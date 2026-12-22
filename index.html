@@ -61,7 +61,7 @@
       <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-5 py-4 flex items-center justify-between">
         <div>
           <h2 class="font-black text-lg">📂 Quản lý học liệu (Dành cho PH/GV)</h2>
-          <p class="text-xs text-blue-100">Nạp JSON khóa đúng Unit, khử trùng thông minh, Prompt chuẩn & Khôi phục mặc định</p>
+          <p class="text-xs text-blue-100">Nạp JSON khóa đúng Unit, khử trùng thông minh, Prompt chuẩn & Đồng bộ GitHub</p>
         </div>
         <button onclick="closeModal('managerModal')" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 font-bold">✕</button>
       </div>
@@ -168,7 +168,6 @@
         <button onclick="closeCourseExam()" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 font-bold">✕</button>
       </div>
 
-      <!-- Course & Controls bar -->
       <div class="px-4 py-3 bg-purple-50/70 border-b border-purple-100 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap gap-1.5" id="examCourseTabs"></div>
@@ -183,10 +182,8 @@
         </div>
       </div>
 
-      <!-- Exam Content -->
       <div id="examBody" class="p-4 sm:p-5 overflow-y-auto flex-1 bg-slate-50/60"></div>
 
-      <!-- Exam Footer -->
       <div id="examFooter" class="px-5 py-3 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
         <div id="examProgressInfo" class="text-xs font-bold text-slate-500"></div>
         <div class="flex gap-2">
@@ -679,12 +676,7 @@ function confirmAction(msg, onOk) {
 function copyElText(elId) {
   const el = document.getElementById(elId);
   el.select();
-  if (document.execCommand) {
-    try { document.execCommand("copy"); toast("Đã sao chép!"); return; } catch (e) {}
-  }
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(el.value).then(() => toast("Đã sao chép!"));
-  }
+  navigator.clipboard.writeText(el.value).then(() => toast("Đã sao chép!"));
 }
 function escapeHtml(s) {
   return String(s || "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -708,7 +700,6 @@ function getGrammarSignature(g) {
 }
 function mergeUnitData(target, incoming) {
   let added = 0;
-  // quickReview
   if (incoming.quickReview) {
     target.quickReview = target.quickReview || { keyVocab: [], keySentences: [], tips: "" };
     (incoming.quickReview.keyVocab || []).forEach(w => {
@@ -722,68 +713,55 @@ function mergeUnitData(target, incoming) {
       added++;
     }
   }
-  // vocabulary
   const vSet = new Set(target.vocabulary.map(v => v.word.trim().toLowerCase()));
   (incoming.vocabulary || []).forEach(v => {
     const key = (v.word || "").trim().toLowerCase();
     if (key && !vSet.has(key)) { target.vocabulary.push({ word: v.word.trim(), meaning: (v.meaning || "").trim() }); vSet.add(key); added++; }
   });
-  // grammar
   const gSet = new Set(target.grammar.map(getGrammarSignature));
   (incoming.grammar || []).forEach(g => {
     const sig = getGrammarSignature(g);
     if (sig && !gSet.has(sig)) { target.grammar.push(g); gSet.add(sig); added++; }
   });
-  // phonics
   const pSet = new Set(target.phonics.map(p => (p.sound || "").trim().toLowerCase()));
   (incoming.phonics || []).forEach(p => {
     const key = (p.sound || "").trim().toLowerCase();
     if (key && !pSet.has(key)) { target.phonics.push(p); pSet.add(key); added++; }
   });
-  // listening
   const lSet = new Set(target.listening.map(l => (l.title || "").trim().toLowerCase()));
   (incoming.listening || []).forEach(l => {
     const key = (l.title || "").trim().toLowerCase();
     if (key && !lSet.has(key)) { target.listening.push(l); lSet.add(key); added++; }
   });
-  // speaking
   const sSet = new Set(target.speaking.map(s => (s.title || "").trim().toLowerCase()));
   (incoming.speaking || []).forEach(s => {
     const key = (s.title || "").trim().toLowerCase();
     if (key && !sSet.has(key)) { target.speaking.push(s); sSet.add(key); added++; }
   });
-  // reading
   const rSet = new Set(target.reading.map(r => (r.title || "").trim().toLowerCase()));
   (incoming.reading || []).forEach(r => {
     const key = (r.title || "").trim().toLowerCase();
     if (key && !rSet.has(key)) { target.reading.push(r); rSet.add(key); added++; }
   });
-  // writing
   const wSet = new Set(target.writing.map(w => (w.title || "").trim().toLowerCase()));
   (incoming.writing || []).forEach(w => {
     const key = (w.title || "").trim().toLowerCase();
     if (key && !wSet.has(key)) { target.writing.push(w); wSet.add(key); added++; }
   });
-  // tests
   const tSet = new Set(target.tests.map(t => (t.title || "").trim().toLowerCase()));
   (incoming.tests || []).forEach(t => {
     const key = (t.title || "").trim().toLowerCase();
     if (key && !tSet.has(key)) { target.tests.push(t); tSet.add(key); added++; }
   });
-  // examExtras cho đề thi Giữa khóa / Cuối khóa (6 Part)
   if (incoming.examExtras && typeof incoming.examExtras === "object") {
     target.examExtras = target.examExtras || { clozePassages: [], speakingPrompts: [], micSentences: [] };
     ["clozePassages", "speakingPrompts", "micSentences"].forEach(k => {
       const arr = Array.isArray(incoming.examExtras[k]) ? incoming.examExtras[k] : [];
       target.examExtras[k] = target.examExtras[k] || [];
-      const seen = new Set(target.examExtras[k].map(x => JSON.stringify(x).toLowerCase()));
+      const existing = new Set(target.examExtras[k].map(x => JSON.stringify(x).toLowerCase()));
       arr.forEach(item => {
         const sig = JSON.stringify(item).toLowerCase();
-        if (!seen.has(sig)) {
-          seen.add(sig);
-          target.examExtras[k].push(item);
-          added++;
-        }
+        if (!existing.has(sig)) { target.examExtras[k].push(item); existing.add(sig); added++; }
       });
     });
   }
@@ -831,7 +809,7 @@ function goHome() {
       <div class="space-y-2">
         <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black">🌟 KID'S BOX 3 • NEW GENERATION</span>
         <h1 class="text-3xl font-black text-slate-900">Học tiếng Anh thật vui mỗi ngày!</h1>
-        <p class="text-sm text-slate-500 max-w-xl">Đủ 8 Units chuẩn giáo trình với Ôn bài nhanh, Flashcard 3D, Luyện nói Mic, Đọc hiểu, Viết, Mini-Test & <strong>Thi Cuối khóa chuẩn 6 Part</strong>.</p>
+        <p class="text-sm text-slate-500 max-w-xl">Đủ 8 Units chuẩn giáo trình với Ôn bài nhanh, Flashcard 3D, Luyện nói Mic (tự cuộn + chấm điểm âm thanh), Đọc hiểu, Viết, Mini-Test & <strong>Thi Cuối khóa chuẩn 6 Part</strong>.</p>
         <div class="flex flex-wrap gap-2 pt-1">
           <button onclick="openManagerModal()" class="px-4 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-extrabold shadow">📂 Quản lý học liệu (PH/GV)</button>
           <button onclick="openCourseExamModal()" class="px-4 py-2.5 rounded-2xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white text-xs font-extrabold shadow">🏆 Thi Giữa khóa / Cuối khóa (6 Part)</button>
@@ -988,7 +966,7 @@ function renderVocab(box, u) {
       <div id="flashMicResult" class="text-center text-xs font-bold mt-2 min-h-[18px]"></div>
     </div>
     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5">
-      ${list.map(v => {
+      ${list.map((v) => {
         const id = regTTS(v.word);
         return `<div class="p-3 rounded-2xl border border-slate-200 bg-slate-50/70 flex items-center justify-between gap-2">
           <div class="min-w-0">
@@ -1004,8 +982,15 @@ function renderVocab(box, u) {
 function practiceFlashMic(word, btn) {
   startMic(heard => {
     const res = scoreWords(word, heard);
-    document.getElementById("flashMicResult").innerHTML = `Bé đọc: <b>${escapeHtml(heard)}</b> — Điểm: <span class="text-emerald-600">${res.score}/10</span> (${res.html})`;
-    if (res.score >= 7) { playSFX("ok"); addStars(1); }
+    const el = document.getElementById("flashMicResult");
+    if (res.score >= 7) {
+      playSFX("ok");
+      addStars(1);
+      el.innerHTML = `Bé đọc: <b>${escapeHtml(heard)}</b> — <span class="text-emerald-600 font-black">Đúng rồi! ${res.score}/10 (+1⭐)</span> (${res.html})`;
+    } else {
+      playSFX("bad");
+      el.innerHTML = `Bé đọc: <b>${escapeHtml(heard)}</b> — <span class="text-rose-600 font-black">Thử lại nhé! ${res.score}/10</span> (${res.html})`;
+    }
   }, btn);
 }
 function savePastedVocabulary() {
@@ -1053,7 +1038,7 @@ function renderVocabQuiz() {
       <div class="text-sm text-slate-500 mb-4">${escapeHtml(item.meaning)}</div>
       <div class="flex justify-center gap-2 mb-3">
         <button onclick="playTTSById('${tid}')" class="px-4 py-2 rounded-xl bg-blue-500 text-white text-xs font-extrabold">🔊 Nghe mẫu</button>
-        <button onclick="startMic(h=>{const r=scoreWords('${item.word.replace(/'/g,"\\'")}',h);document.getElementById('vqMicRes').innerHTML='Bé đọc: <b>'+h+'</b> • Điểm: <b>'+r.score+'/10</b> ('+r.html+')';if(r.score>=7){playSFX('ok');addStars(1);}},this)" class="px-4 py-2 rounded-xl bg-rose-500 text-white text-xs font-extrabold">🎤 Thu âm</button>
+        <button onclick="startMic(h=>{const r=scoreWords('${item.word.replace(/'/g,"\\'")}',h);const el=document.getElementById('vqMicRes');if(r.score>=7){playSFX('ok');addStars(1);el.innerHTML='Bé đọc: <b>'+h+'</b> • <span class=text-emerald-600 font-black>Đúng rồi! '+r.score+'/10 (+1⭐)</span> ('+r.html+')';}else{playSFX('bad');el.innerHTML='Bé đọc: <b>'+h+'</b> • <span class=text-rose-600 font-black>Thử lại nhé! '+r.score+'/10</span> ('+r.html+')';}},this)" class="px-4 py-2 rounded-xl bg-rose-500 text-white text-xs font-extrabold">🎤 Thu âm</button>
         <button onclick="vqIdx=(vqIdx+1)%${list.length};renderVocabQuiz()" class="px-4 py-2 rounded-xl bg-emerald-500 text-white text-xs font-extrabold">Từ tiếp →</button>
       </div>
       <div id="vqMicRes" class="text-sm font-bold min-h-[24px]"></div>
@@ -1213,7 +1198,7 @@ function renderSpeaking(box, u) {
           ${dlg.lines.map((ln, i) => {
             const isChild = ln.role === spkRole;
             const id = regTTS(ln.text);
-            return `<div class="p-3 rounded-xl bg-white border border-rose-100">
+            return `<div id="spkLine_${i}" class="p-3 rounded-xl bg-white border-2 border-rose-100 transition-all duration-300">
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2">
                   <span class="px-2 py-0.5 rounded-lg text-[11px] font-black ${isChild?'bg-rose-100 text-rose-700':'bg-sky-100 text-sky-700'}">${isChild?'👦 Bé':'🤖 Máy'} (${ln.role})</span>
@@ -1232,12 +1217,34 @@ function renderSpeaking(box, u) {
     ` : `<p class="text-sm text-slate-400">Chưa có bài nói nào.</p>`}
   `;
 }
+function highlightSpkLine(idx, isChild) {
+  const dlg = getActiveUnit().speaking[spkIdx];
+  if (!dlg) return;
+  dlg.lines.forEach((_, k) => {
+    const el = document.getElementById("spkLine_" + k);
+    if (el) el.classList.remove("border-rose-500", "bg-rose-50", "border-sky-500", "bg-sky-50", "ring-2", "ring-rose-300", "ring-sky-300", "scale-[1.01]");
+  });
+  const cur = document.getElementById("spkLine_" + idx);
+  if (cur) {
+    cur.classList.add(isChild ? "border-rose-500" : "border-sky-500", isChild ? "bg-rose-50" : "bg-sky-50", "ring-2", isChild ? "ring-rose-300" : "ring-sky-300", "scale-[1.01]");
+    cur.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
 function speakLineMic(i, btn) {
+  highlightSpkLine(i, true);
   const ln = getActiveUnit().speaking[spkIdx].lines[i];
+  const resEl = document.getElementById("spkRes_" + i);
+  if (resEl) resEl.innerHTML = `<span class="text-rose-600 animate-pulse">🎤 Đang nghe bé đọc...</span>`;
   startMic(heard => {
     const r = scoreWords(ln.text, heard);
-    document.getElementById("spkRes_" + i).innerHTML = `Điểm: <b>${r.score}/10</b> — ${r.html}`;
-    if (r.score >= 7) { playSFX("ok"); addStars(1); }
+    if (r.score >= 7) {
+      playSFX("ok");
+      addStars(1);
+      if (resEl) resEl.innerHTML = `Điểm: <b class="text-emerald-600">${r.score}/10 (+1⭐)</b> — ${r.html}`;
+    } else {
+      playSFX("bad");
+      if (resEl) resEl.innerHTML = `Điểm: <b class="text-rose-600">${r.score}/10 (Thử lại nhé!)</b> — ${r.html}`;
+    }
   }, btn);
 }
 function startAutoRoleplay() {
@@ -1245,17 +1252,38 @@ function startAutoRoleplay() {
   if (!dlg) return;
   let i = 0;
   function step() {
-    if (i >= dlg.lines.length) { toast("🎉 Hoàn thành đoạn đối thoại! +2⭐"); addStars(2); return; }
+    if (i >= dlg.lines.length) {
+      playSFX("ok");
+      toast("🎉 Hoàn thành đoạn đối thoại! +2⭐");
+      addStars(2);
+      return;
+    }
     const ln = dlg.lines[i];
-    if (ln.role !== spkRole) {
-      speakText(ln.text, () => { i++; setTimeout(step, 350); });
+    const isChild = ln.role === spkRole;
+    highlightSpkLine(i, isChild);
+    const el = document.getElementById("spkRes_" + i);
+    if (!isChild) {
+      if (el) el.innerHTML = `<span class="text-sky-600">🤖 Máy đang đọc câu ${i+1}...</span>`;
+      speakText(ln.text, () => {
+        if (el) el.innerHTML = `<span class="text-slate-400">✓ Máy đã đọc xong</span>`;
+        i++;
+        setTimeout(step, 400);
+      });
     } else {
-      toast(`Đến lượt bé nói câu ${i+1}...`);
+      if (el) el.innerHTML = `<span class="text-rose-600 font-black animate-pulse">👉 ĐẾN LƯỢT BÉ! Hãy đọc to câu ${i+1}...</span>`;
+      toast(`Đến lượt bé đọc câu ${i+1}!`);
       startMic(heard => {
         const r = scoreWords(ln.text, heard);
-        const el = document.getElementById("spkRes_" + i);
-        if (el) el.innerHTML = `Điểm: <b>${r.score}/10</b> — ${r.html}`;
-        i++; setTimeout(step, 500);
+        if (r.score >= 7) {
+          playSFX("ok");
+          addStars(1);
+          if (el) el.innerHTML = `Điểm: <b class="text-emerald-600">${r.score}/10 (+1⭐)</b> — ${r.html}`;
+        } else {
+          playSFX("bad");
+          if (el) el.innerHTML = `Điểm: <b class="text-rose-600">${r.score}/10 (Cố lên!)</b> — ${r.html}`;
+        }
+        i++;
+        setTimeout(step, 600);
       });
     }
   }
@@ -1375,7 +1403,7 @@ function openCustomTestModal() {
   document.getElementById("miniTestPromptBox").value =
 `Bạn là giáo viên tiếng Anh tiểu học (Kid's Box 3).
 Hãy tạo 1 đề Mini-Test gồm 10 câu bám sát CHỈ Unit ${u.unit}: ${u.title}.
-TUYỆT ĐỐI KHÔNG lấy từ vựng, ngữ pháp, bài đọc, hội thoại, bài nghe, nói, viết của Unit khác.
+NGUYÊN TẮC BẮT BUỘC: Chỉ sử dụng kiến thức, từ vựng, mẫu câu, ngữ pháp, phonics và hoạt động có căn cứ trong hai cuốn sách Pupil's Book và Activity Book đã cung cấp. Không tự thêm kiến thức ngoài sách, không tự suy diễn nội dung bị thiếu và không gán nội dung tự tạo thành nội dung của sách.
 Phủ đủ 6 dạng: listening, odd_one_out, dialogue, grammar, reorder, error_spot.
 CHỈ trả về JSON hợp lệ:
 {
@@ -1389,8 +1417,7 @@ CHỈ trả về JSON hợp lệ:
 }
 function importCustomMiniTest() {
   try {
-    const cleaned = cleanJsonString(document.getElementById("customTestJsonInput").value);
-    const obj = JSON.parse(cleaned);
+    const obj = JSON.parse(cleanJsonString(document.getElementById("customTestJsonInput").value));
     const u = getActiveUnit();
     if (obj.unit && Number(obj.unit) !== u.unit) {
       return toast(`⚠️ Đề này ghi Unit ${obj.unit}, không khớp Unit ${u.unit} đang mở!`);
@@ -1420,7 +1447,7 @@ function switchMgrTab(tab) {
         <select id="importTargetUnit" class="px-3 py-1.5 rounded-xl border border-blue-200 text-xs font-bold bg-white">
           ${unitsData.map(u => `<option value="${u.unit}" ${u.unit===activeU.unit?'selected':''}>Unit ${u.unit}: ${escapeHtml(u.title)}</option>`).join("")}
         </select>
-        <span class="text-[11px] text-blue-600 font-semibold">(Hệ thống kiểm tra trường "unit" để tránh nạp nhầm!)</span>
+        <span class="text-[11px] text-blue-600 font-semibold">(Hệ thống sẽ kiểm tra trường "unit" trong JSON để tránh nạp nhầm!)</span>
       </div>
       <div class="flex flex-wrap items-center gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-200">
         <label class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold cursor-pointer">
@@ -1438,21 +1465,21 @@ function switchMgrTab(tab) {
   } else if (tab === "prompt") {
     const promptText =
 `Bạn là giáo viên tiếng Anh tiểu học soạn học liệu chuẩn Cambridge A1 Movers cho giáo trình Kid's Box 3 (New Generation).
-Đây là PROMPT DÙNG CHUNG cho cả 8 Unit. Hãy chờ Unit mục tiêu mà người dùng gửi ở lượt tiếp theo (VD: "Unit 1", "Unit 2", ...). Khi nhận được Unit N, CHỈ lấy dữ liệu thuộc Unit N trong nguồn NotebookLM, TUYỆT ĐỐI KHÔNG trộn nội dung của Unit khác.
+Đây là PROMPT DÙNG CHUNG cho cả 8 Unit. Hãy chờ Unit mục tiêu mà người dùng gửi ở lượt tiếp theo (VD: "Unit 1", "Unit 2", ...). Khi nhận được Unit N, CHỈ lấy dữ liệu thuộc Unit N trong nguồn NotebookLM.
 
 NGUYÊN TẮC BẮT BUỘC:
-- Chỉ sử dụng kiến thức, từ vựng, mẫu câu, ngữ pháp, phonics và hoạt động có căn cứ trong hai cuốn sách đã cung cấp (Pupil’s Book và Activity Book).
+- Chỉ sử dụng kiến thức, từ vựng, mẫu câu, ngữ pháp, phonics và hoạt động có căn cứ trong hai cuốn sách (Pupil's Book và Activity Book) đã cung cấp.
 - KHÔNG tự thêm kiến thức ngoài sách, KHÔNG tự suy diễn nội dung bị thiếu và KHÔNG gán nội dung tự tạo thành nội dung của sách.
-- Kết hợp cả Pupil’s Book và Activity Book để bảo đảm không bỏ sót kiến thức và dạng bài luyện tập.
-- Nếu phần nào trong nguồn bị thiếu hoặc không tìm thấy, để mảng rỗng [] hoặc chuỗi rỗng "".
+- Kết hợp cả Pupil's Book và Activity Book để bảo đảm không bỏ sót kiến thức và dạng bài luyện tập.
+- Nếu mục nào trong nguồn sách không có đủ dữ liệu, hãy để mảng rỗng [] hoặc chuỗi rỗng "" thay vì tự bịa.
 
-Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown) với "unit": N và ĐỦ các mục phục vụ cả học theo Unit lẫn Thi Giữa khóa / Cuối khóa (6 Part):
+Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown \`\`\`json nếu có thể) với "unit": N và ĐỦ các trường phục vụ cả học theo Unit lẫn Thi Giữa khóa / Cuối khóa 6 Part:
 1. "quickReview": { "keyVocab": [], "keySentences": [], "tips": "Mỗi mẹo 1 dòng riêng biệt" }
-2. "vocabulary": [ { "word": "...", "meaning": "..." } ] (đầy đủ từ vựng của Unit trong 2 sách)
+2. "vocabulary": [ { "word": "...", "meaning": "..." } ] (tiếng Anh và nghĩa tiếng Việt)
 3. "grammar": [ { "title": "...", "rule": "...", "examples": [] } ]
 4. "phonics": [ { "sound": "...", "words": [], "sentence": "..." } ]
-5. "listening": [ { "title": "...", "script": "...", "questions": [ { "question": "...", "options": ["..."], "answer": 0 } ] } ] (ưu tiên lấy từ bài nghe/hội thoại trong sách, answer là chỉ số 0..n-1)
-6. "speaking": [ { "title": "...", "lines": [ { "role": "A", "text": "..." }, { "role": "B", "text": "..." } ] } ] (6-8 lượt thoại bám sát mẫu câu trong sách)
+5. "listening": [ { "title": "...", "script": "...", "questions": [ { "question": "...", "options": ["..."], "answer": 0 } ] } ] (answer là chỉ số 0..n-1)
+6. "speaking": [ { "title": "...", "lines": [ { "role": "A", "text": "..." }, { "role": "B", "text": "..." } ] } ] (6-8 lượt thoại)
 7. "reading": [ { "title": "...", "passage": "...", "glossary": [ { "word": "...", "meaning": "..." } ], "questions": [ { "type": "multiple_choice|true_false|fill_blank", "prompt": "...", "options": ["..."], "answer": "..." } ] } ]
 8. "writing": [ { "title": "...", "prompt": "...", "wordBank": [], "sampleAnswer": "..." } ]
 9. "tests": [ { "title": "...", "questions": [ { "type": "listening|odd_one_out|dialogue|grammar|reorder|error_spot", "prompt": "...", "options": ["..."], "answer": "..." } ] } ] (phủ đủ 6 dạng để bốc đề thi cuối khóa không trùng)
@@ -1464,7 +1491,7 @@ Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown) với "unit": 
     body.innerHTML = `
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <span class="text-xs font-black text-blue-700">Prompt chung cho mọi Unit (Schema v1.1 • 6-Part Exam)</span>
+          <span class="text-xs font-black text-blue-700">Prompt chung cho mọi Unit (Schema v1.1 • Bám sát PB & AB)</span>
           <p class="text-[11px] text-slate-500">Dán prompt này vào NotebookLM trước, sau đó nhắn <b>Unit 1</b> hoặc <b>Unit 2</b>...</p>
         </div>
         <button onclick="copyElText('mgrPromptBox')" class="px-3 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-extrabold">📋 Copy 1 chạm</button>
@@ -1475,13 +1502,21 @@ Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown) với "unit": 
     body.innerHTML = `
       <div class="grid sm:grid-cols-2 gap-3">
         <button onclick="downloadJsonBackup()" class="p-4 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-left">
-          <div class="font-black text-sm text-emerald-800">💾 Tải bản sao lưu JSON</div>
-          <div class="text-xs text-emerald-600 mt-1">Lưu toàn bộ 8 Units hiện tại thành file .json</div>
+          <div class="font-black text-sm text-emerald-800">💾 Tải bản sao lưu chuẩn (kidsbox3_data.json)</div>
+          <div class="text-xs text-emerald-600 mt-1">Lưu toàn bộ 8 Units hiện tại để up lên GitHub đồng bộ nhiều máy</div>
         </button>
         <button onclick="downloadHtmlSnapshot()" class="p-4 rounded-2xl bg-blue-50 hover:bg-blue-100 border border-blue-200 text-left">
           <div class="font-black text-sm text-blue-800">📦 Xuất file HTML dùng offline</div>
           <div class="text-xs text-blue-600 mt-1">Tải bản ứng dụng kèm dữ liệu đang có</div>
         </button>
+      </div>
+      <div class="p-3.5 rounded-2xl bg-indigo-50 border border-indigo-200 text-xs text-indigo-900 space-y-1.5">
+        <div class="font-black text-sm">🌐 Hướng dẫn đồng bộ dữ liệu trên GitHub (Mở mọi máy tính):</div>
+        <ol class="list-decimal list-inside space-y-1 font-semibold">
+          <li>Nhấn <b>Tải bản sao lưu chuẩn</b> ở trên để tải tệp tên chính xác là <code class="bg-white px-1.5 py-0.5 rounded font-black text-indigo-700">kidsbox3_data.json</code>.</li>
+          <li>Upload cả <code class="bg-white px-1.5 py-0.5 rounded font-black text-indigo-700">index.html</code> (file app này) và <code class="bg-white px-1.5 py-0.5 rounded font-black text-indigo-700">kidsbox3_data.json</code> vào <b>cùng một thư mục gốc</b> trên repository GitHub.</li>
+          <li>Khi mở bằng link GitHub Pages trên máy tính hoặc điện thoại khác, app sẽ <b>tự động nhận diện và nạp</b> dữ liệu mới nhất từ <code class="bg-white px-1 rounded">kidsbox3_data.json</code>!</li>
+        </ol>
       </div>
       <div class="border-t border-slate-200 pt-4 space-y-2">
         <div class="text-xs font-black text-rose-700">🔄 Khôi phục mặc định (Xóa dữ liệu JSON vừa nạp)</div>
@@ -1493,14 +1528,12 @@ Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown) với "unit": 
     `;
   }
 }
-
 function cleanJsonString(raw) {
   let s = String(raw || "").replace(/^\uFEFF/, "").trim();
   s = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
   s = s.replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
   return s;
 }
-
 function handleJsonFileSelect(ev) {
   const file = ev.target && ev.target.files && ev.target.files[0];
   if (!file) return;
@@ -1511,17 +1544,17 @@ function handleJsonFileSelect(ev) {
     const ta = document.getElementById("jsonImportText");
     if (ta) {
       ta.value = String(reader.result || "");
-      toast("Đã tải tệp " + file.name + ". Nhấn 'Nạp & Khử trùng thông minh' để áp dụng.");
+      toast("Đã tải nội dung tệp " + file.name + ". Nhấn 'Nạp & Khử trùng thông minh' để áp dụng.");
     }
   };
   reader.onerror = () => toast("❌ Không đọc được tệp JSON này!");
   reader.readAsText(file, "utf-8");
 }
-
 function runJsonImport() {
   try {
     const ta = document.getElementById("jsonImportText");
-    const cleaned = cleanJsonString(ta ? ta.value : "");
+    const rawText = ta ? ta.value : "";
+    const cleaned = cleanJsonString(rawText);
     if (!cleaned) {
       return toast("⚠️ Vui lòng chọn tệp .json hoặc dán nội dung JSON trước!");
     }
@@ -1553,11 +1586,9 @@ function runJsonImport() {
         matchedAny = true;
       }
     }
-
     if (!matchedAny) {
       return toast("⚠️ Không có dữ liệu Unit hợp lệ để nạp!");
     }
-
     saveData();
     toast(`✅ Đã nạp thành công ${totalAdded} mục mới (đã chặn trùng)!`);
     closeModal("managerModal");
@@ -1567,7 +1598,6 @@ function runJsonImport() {
     toast("❌ Lỗi đọc JSON: " + (e && e.message ? e.message : "Kiểm tra lại cú pháp."));
   }
 }
-
 function resetSingleUnit(uNum) {
   confirmAction(`Xóa toàn bộ dữ liệu nạp thêm ở Unit ${uNum} và khôi phục mặc định?`, () => {
     const idx = unitsData.findIndex(u => u.unit === uNum);
@@ -1583,7 +1613,8 @@ function resetAllUnits() {
 }
 function downloadJsonBackup() {
   const blob = new Blob([JSON.stringify(unitsData, null, 2)], { type: "application/json" });
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kidsbox3_backup.json"; a.click();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kidsbox3_data.json"; a.click();
+  toast("✅ Đã tải kidsbox3_data.json! Hãy đặt file này cùng thư mục với index.html trên GitHub.");
 }
 function downloadHtmlSnapshot() {
   const blob = new Blob([document.documentElement.outerHTML], { type: "text/html" });
@@ -1605,13 +1636,11 @@ function buildCourseExamSets(courseId) {
   const numSets = Math.max(1, Math.min(2, allListen.length));
   const sets = [];
   for (let s = 0; s < numSets; s++) {
-    // Part 1: Listening
     const lItem = allListen[s % allListen.length];
     const p1Qs = (lItem.questions || [{ question: lItem.question, options: lItem.options, answer: lItem.answer }]).map((q, qi) => ({
       id: `p1_${qi}`, question: q.question, options: q.options, answer: q.answer
     }));
 
-    // Part 2: Reading (2a comprehension + 2b real cloze passage)
     const rItem = allRead[s % allRead.length];
     const clozeBankByCourse = {
       1: [
@@ -1654,17 +1683,15 @@ function buildCourseExamSets(courseId) {
     const extraCloze = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.clozePassages)) ? u.examExtras.clozePassages : []);
     const clozePool = extraCloze.length ? extraCloze : (clozeBankByCourse[courseId] || clozeBankByCourse[1]);
     const clozeObj = clozePool[s % clozePool.length];
-    const clozeItems = (clozeObj.answers || []).map((ans, idx) => ({
+    const clozeItems = clozeObj.answers.map((ans, idx) => ({
       id: `p2b_${idx}`,
       clue: `Chỗ trống (${idx+1}):`,
       answer: ans
     }));
 
-    // Part 3: Grammar & Logic
     const p3Qs = allTests.filter(q => ["grammar","odd_one_out","reorder","error_spot"].includes(q.type));
     const p3Slice = (s === 0 ? p3Qs.slice(0, 6) : p3Qs.slice(Math.max(0, p3Qs.length - 6)));
 
-    // Part 4: Vocabulary unscramble
     const p4Items = [...allVocab].sort(() => (s === 0 ? 1 : -1) * (Math.random() - 0.5)).slice(0, 5).map((v, i) => ({
       id: `p4_${i}`,
       meaning: v.meaning,
@@ -1672,19 +1699,17 @@ function buildCourseExamSets(courseId) {
       answer: v.word
     }));
 
-    // Part 5: Writing
     const wItem = allWriting[s % allWriting.length];
 
-    // Part 6: Speaking (6a situational + 6b Mic)
-    const extraSpk = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.speakingPrompts)) ? u.examExtras.speakingPrompts.map(sp => ({ type: "dialogue", unit: u.unit, prompt: sp.situation, options: sp.options, answer: sp.answer })) : []);
     const p6Qs = allTests.filter(q => q.type === "dialogue");
-    const extraP6 = allKeys.slice(0, Math.max(0, 3 - p6Qs.length)).map(k => ({
+    const extraP6 = allKeys.slice(0, Math.max(0, 3 - p6Qs.length)).map((k) => ({
       type: "dialogue",
       unit: k.unit,
       prompt: `Chọn câu phản hồi/mẫu câu đúng chủ đề Unit ${k.unit}:`,
       options: [k.sentence, "I am fine, thank you.", "It's a blue pencil."],
       answer: k.sentence
     }));
+
     const extraMic = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.micSentences)) ? u.examExtras.micSentences.map(sentence => ({ unit: u.unit, sentence })) : []);
     const micSource = extraMic.length ? extraMic : allKeys;
 
@@ -1693,12 +1718,16 @@ function buildCourseExamSets(courseId) {
       part1: { unit: lItem.unit, title: lItem.title, script: lItem.script, questions: p1Qs },
       part2: {
         comp: { unit: rItem.unit, title: rItem.title, passage: rItem.passage, questions: rItem.questions || [] },
-        cloze: { title: "Đọc đoạn văn và điền từ thích hợp vào chỗ trống", passage: clozeObj.text, wordBank: [...(clozeObj.bank || [])].sort(() => Math.random()-0.5), items: clozeItems }
+        cloze: { title: "Đọc đoạn văn và điền từ thích hợp vào chỗ trống", passage: clozeObj.text, wordBank: [...clozeObj.bank].sort(() => Math.random()-0.5), items: clozeItems }
       },
       part3: p3Slice,
       part4: p4Items,
       part5: wItem,
-      part6: [...extraSpk, ...p6Qs, ...extraP6].slice(0, 4),
+      part6: [
+        ...cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.speakingPrompts)) ? u.examExtras.speakingPrompts.map(sp => ({ type: "dialogue", unit: u.unit, prompt: sp.situation, options: sp.options, answer: sp.answer })) : []),
+        ...p6Qs,
+        ...extraP6
+      ].slice(0, 4),
       part6Mic: micSource.slice(s * 2, s * 2 + 2).map((k, idx) => ({ id: `p6mic_${idx}`, unit: k.unit, sentence: k.sentence }))
     });
   }
@@ -1888,7 +1917,7 @@ function renderCourseExam() {
       <h3 class="font-black text-base text-slate-800">${escapeHtml(w.title)}</h3>
       <p class="text-xs font-semibold text-slate-600">${escapeHtml(w.prompt)}</p>
       <div class="flex flex-wrap gap-1.5">${(w.wordBank||[]).map(wb => `<button onclick="examAnswers['p5']=(examAnswers['p5']?examAnswers['p5']+' ':'')+this.dataset.w;renderCourseExam()" data-w="${escapeHtml(wb)}" class="px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200 text-xs font-bold">+ ${escapeHtml(wb)}</button>`).join("")}</div>
-      <textarea ${examSubmitted?'disabled':''} oninput="examAnswers['p5']=this.value" rows="5" class="w-full p-3 rounded-xl border border-slate-300 text-sm" placeholder="Viết 3-4 câu của bé ở đây...">${escapeHtml(examAnswers['p5']||'')}</textarea>
+      <textarea oninput="examAnswers['p5']=this.value" rows="5" class="w-full p-3 rounded-xl border border-slate-300 text-sm" placeholder="Viết 3-4 câu của bé ở đây...">${escapeHtml(examAnswers['p5']||'')}</textarea>
       <button onclick="speakText(examAnswers['p5']||'')" class="px-4 py-1.5 rounded-xl bg-sky-500 text-white text-xs font-extrabold">🔊 Nghe lại bài viết</button>
     </div>`;
   } else {
@@ -2008,9 +2037,25 @@ function openHistoryModal() {
   `).join("") : `<div class="text-center text-sm text-slate-400 py-8">Chưa có lịch sử thi nào.</div>`;
 }
 
-// INIT
+// INIT & AUTO-LOAD FROM GITHUB (kidsbox3_data.json)
+async function autoLoadRemoteData() {
+  try {
+    const res = await fetch("./kidsbox3_data.json?t=" + Date.now());
+    if (!res.ok) return;
+    const parsed = await res.json();
+    if (Array.isArray(parsed) && parsed.length === 8) {
+      unitsData = parsed;
+      saveData();
+      if (currentUnitId) renderUnit(); else goHome();
+      toast("☁️ Đã tự động đồng bộ học liệu từ kidsbox3_data.json!");
+    }
+  } catch (e) {
+    // Chạy offline (file://) hoặc chưa có kidsbox3_data.json -> dùng dữ liệu localStorage/mặc định
+  }
+}
 saveMeta();
 goHome();
+autoLoadRemoteData();
 </script>
 </body>
 </html>
