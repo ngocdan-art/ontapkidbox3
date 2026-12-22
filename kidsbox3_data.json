@@ -1,0 +1,4520 @@
+[
+  {
+    "unit": 1,
+    "title": "Family matters",
+    "vnTitle": "Gia đình yêu thương",
+    "icon": "👨‍👩‍👧‍👦",
+    "color": "from-blue-500 to-sky-500",
+    "quickReview": {
+      "keyVocab": [
+        "aunt",
+        "uncle",
+        "cousin",
+        "daughter",
+        "son",
+        "grandparent",
+        "naughty",
+        "quiet",
+        "granddaughter",
+        "grandson",
+        "parents",
+        "grandparents",
+        "beard",
+        "clever",
+        "curly hair",
+        "fair hair",
+        "straight hair",
+        "moustache"
+      ],
+      "keySentences": [
+        "Who's Stella's uncle? He's Uncle Fred.",
+        "She likes painting pictures.",
+        "Grandpa Star is taking a photo of his grandson.",
+        "Who's Stella's uncle? - Uncle Fred.",
+        "He's taking a photo of his son.",
+        "She enjoys reading about science.",
+        "He wants to ride his bike."
+      ],
+      "tips": "1. Sở hữu cách ('s): Thêm 's sau tên/danh từ chỉ người để nói quan hệ gia đình (Stella's uncle).\n2. Sở thích: like / love / enjoy + V-ing (I like reading. She loves riding her bike.).\n3. Hiện tại tiếp diễn: S + am/is/are + V-ing để tả hành động đang diễn ra.\nChú ý phân biệt sở hữu cách 's (danh từ + 's) với dạng viết tắt của is/has.\nGhi nhớ quy tắc: enjoy / like / love + V-ing, want + to-infinitive."
+    },
+    "vocabulary": [
+      {
+        "word": "aunt",
+        "meaning": "cô, dì, bác gái"
+      },
+      {
+        "word": "uncle",
+        "meaning": "chú, cậu, bác trai"
+      },
+      {
+        "word": "cousin",
+        "meaning": "anh/chị/em họ"
+      },
+      {
+        "word": "daughter",
+        "meaning": "con gái"
+      },
+      {
+        "word": "son",
+        "meaning": "con trai"
+      },
+      {
+        "word": "grandparent",
+        "meaning": "ông / bà"
+      },
+      {
+        "word": "naughty",
+        "meaning": "nghịch ngợm"
+      },
+      {
+        "word": "quiet",
+        "meaning": "yên lặng, trầm tính"
+      },
+      {
+        "word": "parents",
+        "meaning": "bố mẹ"
+      },
+      {
+        "word": "granddaughter",
+        "meaning": "cháu gái (của ông bà)"
+      },
+      {
+        "word": "grandson",
+        "meaning": "cháu trai (của ông bà)"
+      },
+      {
+        "word": "grandparents",
+        "meaning": "ông bà"
+      },
+      {
+        "word": "beard",
+        "meaning": "râu quai nón"
+      },
+      {
+        "word": "clever",
+        "meaning": "thông minh"
+      },
+      {
+        "word": "curly hair",
+        "meaning": "tóc xoăn"
+      },
+      {
+        "word": "fair hair",
+        "meaning": "tóc vàng / sáng màu"
+      },
+      {
+        "word": "straight hair",
+        "meaning": "tóc thẳng"
+      },
+      {
+        "word": "moustache",
+        "meaning": "ria mép"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Possessive 's (Sở hữu cách)",
+        "rule": "Thêm 's sau danh từ chỉ người hoặc tên riêng để nói về mối quan hệ gia đình hoặc sở hữu.",
+        "examples": [
+          "Simon's cousin is clever.",
+          "That is Aunt May's bag."
+        ]
+      },
+      {
+        "title": "like / love / enjoy + V-ing (Sở thích)",
+        "rule": "Dùng để nói sở thích. Với He/She/It thêm 's' vào sau động từ chính.",
+        "examples": [
+          "I like painting pictures.",
+          "She loves riding her bike."
+        ]
+      },
+      {
+        "title": "Present Continuous (Thì hiện tại tiếp diễn)",
+        "rule": "Diễn tả hành động đang xảy ra tại thời điểm nói. Cấu trúc: S + am/is/are + V-ing.",
+        "examples": [
+          "He's taking a photo of his son.",
+          "They are playing tennis in the garden."
+        ]
+      },
+      {
+        "title": "Present Simple with enjoy/like/love & want",
+        "rule": "Sử dụng enjoy / like / love + V-ing để chỉ sở thích và want + to V để chỉ mong muốn.",
+        "examples": [
+          "She enjoys reading books.",
+          "He wants to ride his bicycle."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/eɪ/ (ay, ai)",
+        "words": [
+          "May",
+          "day",
+          "paint",
+          "play",
+          "train"
+        ],
+        "sentence": "Aunt May likes painting on a sunny day."
+      },
+      {
+        "sound": "er (/ər/)",
+        "words": [
+          "father",
+          "mother",
+          "brother",
+          "sister",
+          "farmer",
+          "doctor",
+          "dinner",
+          "computer"
+        ],
+        "sentence": "My brother and my father enjoy eating dinner together."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: The Star Family Photo",
+        "script": "Hello! Look at this photo of the Star family. Aunt May is a doctor. She is very kind. Uncle Fred lives on a farm with a big dog and two cats. Simon is playing football in the garden.",
+        "questions": [
+          {
+            "question": "What does Aunt May do?",
+            "options": [
+              "A teacher",
+              "A doctor",
+              "A farmer"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where does Uncle Fred live?",
+            "options": [
+              "In a city",
+              "On a farm",
+              "At the beach"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What is Simon doing?",
+            "options": [
+              "Playing football",
+              "Swimming",
+              "Painting"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Listening 2: Hobbies in the Park",
+        "script": "Today is Sunday. Stella is sitting under a big tree. She is reading a comic book. Her brother Simon loves riding his bike in the park.",
+        "questions": [
+          {
+            "question": "Where is Stella reading?",
+            "options": [
+              "In her bedroom",
+              "Under a tree",
+              "On the bus"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What does Simon love doing?",
+            "options": [
+              "Singing",
+              "Riding his bike",
+              "Cooking"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Listen and choose the correct answer",
+        "script": "Hello! My family is in the park today. My uncle Fred is a farmer. He has got a short fair beard. My aunt May is a doctor, and she has got straight hair. My sister Stella is very clever. She is sitting under the tree and reading a book.",
+        "questions": [
+          {
+            "question": "What is Uncle Fred's job?",
+            "options": [
+              "He's a doctor",
+              "He's a farmer",
+              "He's a teacher"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What kind of hair does Aunt May have?",
+            "options": [
+              "Straight hair",
+              "Curly hair",
+              "Short hair"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "What is Stella doing under the tree?",
+            "options": [
+              "Riding a bike",
+              "Painting a picture",
+              "Reading a book"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện 1: Giới thiệu thành viên gia đình",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Hi! Who is that woman in the photo?"
+          },
+          {
+            "role": "B",
+            "text": "That's my aunt. Her name is May."
+          },
+          {
+            "role": "A",
+            "text": "What does she do?"
+          },
+          {
+            "role": "B",
+            "text": "She is a doctor. She is very kind."
+          },
+          {
+            "role": "A",
+            "text": "And who is the man next to her?"
+          },
+          {
+            "role": "B",
+            "text": "That's my uncle Fred. He lives on a farm."
+          },
+          {
+            "role": "A",
+            "text": "Does he like animals?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, he loves horses and dogs!"
+          }
+        ]
+      },
+      {
+        "title": "Talking about family and appearance",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Hi! Who is that man in the photo?"
+          },
+          {
+            "role": "B",
+            "text": "That's my uncle Fred."
+          },
+          {
+            "role": "A",
+            "text": "What does he look like?"
+          },
+          {
+            "role": "B",
+            "text": "He's got grey hair and a short beard."
+          },
+          {
+            "role": "A",
+            "text": "What is he doing?"
+          },
+          {
+            "role": "B",
+            "text": "He's taking a photo of his son."
+          },
+          {
+            "role": "A",
+            "text": "What does he enjoy doing?"
+          },
+          {
+            "role": "B",
+            "text": "He enjoys riding his bike in the park."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "The Star Family",
+        "passage": "Hello! My name is Stella. I live with my mum, dad, brother Simon, and sister Suzy. Simon is nine and he likes playing football. Suzy is six and she loves riding her bike. My aunt May is a doctor. My uncle Fred lives on a farm with a big dog and two naughty cats!",
+        "glossary": [
+          {
+            "word": "live with",
+            "meaning": "sống cùng với"
+          },
+          {
+            "word": "farm",
+            "meaning": "nông trại"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How old is Simon?",
+            "options": [
+              "Six",
+              "Nine",
+              "Ten"
+            ],
+            "answer": "Nine"
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What does Aunt May do?",
+            "options": [
+              "A doctor",
+              "A teacher",
+              "A farmer"
+            ],
+            "answer": "A doctor"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Suzy loves riding her bike.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "True"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Uncle Fred lives on a ____.",
+            "options": [
+              "farm",
+              "city",
+              "bus"
+            ],
+            "answer": "farm"
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "How many cats does Uncle Fred have?",
+            "options": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "answer": "Two"
+          }
+        ]
+      },
+      {
+        "title": "The Star Family in the Garden",
+        "passage": "The Star family are spending time in the garden today. Aunt May is sitting on a chair. She has got straight black hair and she is a doctor. Simon is wearing a blue helmet because he is riding his bike with his Uncle Fred. Uncle Fred has got a fair beard and he loves cycling. Suzy is playing with her dog. The dog is naughty and doesn't like having a bath! Grandma Star is very quiet; she is painting a picture of her granddaughter Stella. Stella is clever and enjoys reading books about science.",
+        "glossary": [
+          {
+            "word": "clever",
+            "meaning": "thông minh"
+          },
+          {
+            "word": "naughty",
+            "meaning": "nghịch ngợm"
+          },
+          {
+            "word": "quiet",
+            "meaning": "trầm tính"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is Simon wearing a helmet?",
+            "options": [
+              "Because he is playing tennis",
+              "Because he is riding his bike",
+              "Because he is swimming"
+            ],
+            "answer": "Because he is riding his bike"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Grandma Star is painting a picture of Stella.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "True"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Stella is clever and enjoys reading books about ______.",
+            "options": [
+              "science",
+              "art",
+              "music"
+            ],
+            "answer": "science"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Viết về gia đình của bé",
+        "prompt": "Hãy viết 3–4 câu giới thiệu tên, nghề nghiệp và sở thích của 1 người thân trong gia đình.",
+        "wordBank": [
+          "My",
+          "aunt",
+          "uncle",
+          "is",
+          "likes",
+          "riding",
+          "painting",
+          "kind"
+        ],
+        "sampleAnswer": "My aunt is May. She is a doctor. She is very kind. She likes painting pictures."
+      },
+      {
+        "title": "Miêu tả anh/chị/em họ",
+        "prompt": "Viết 3 câu nói về tính cách và sở thích của cousin.",
+        "wordBank": [
+          "cousin",
+          "is",
+          "quiet",
+          "clever",
+          "enjoys",
+          "reading",
+          "football"
+        ],
+        "sampleAnswer": "My cousin is Tom. He is clever and quiet. He enjoys reading books."
+      },
+      {
+        "title": "Write about a family member",
+        "prompt": "Write 4-5 sentences describing one of your family members, their appearance, and what they like doing.",
+        "wordBank": [
+          "uncle",
+          "aunt",
+          "beard",
+          "curly hair",
+          "clever",
+          "enjoys",
+          "wants to"
+        ],
+        "sampleAnswer": "My uncle is a farmer. He has got short brown hair and a fair beard. He is very clever and kind. In his free time, he enjoys riding his bike in the countryside. He wants to buy a new bicycle next month."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 1 - Chuẩn 6 dạng bài",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Nghe: 'Uncle Fred lives on a farm.' — Where does Uncle Fred live?",
+            "options": [
+              "In a city",
+              "On a farm",
+              "At school"
+            ],
+            "answer": "On a farm"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "aunt",
+              "uncle",
+              "cinema",
+              "cousin"
+            ],
+            "answer": "cinema"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: Who is that boy? — B: ____",
+            "options": [
+              "He's my son.",
+              "Yes, I do.",
+              "It's sunny."
+            ],
+            "answer": "He's my son."
+          },
+          {
+            "type": "grammar",
+            "prompt": "She ____ playing badminton with her cousin.",
+            "options": [
+              "like",
+              "likes",
+              "liking"
+            ],
+            "answer": "likes"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Sắp xếp: uncle / lives / My / farm. / on / a",
+            "options": [
+              "My uncle lives on a farm.",
+              "Lives my uncle on a farm.",
+              "On a farm lives my uncle."
+            ],
+            "answer": "My uncle lives on a farm."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Tìm lỗi sai: 'Stella brother is very clever.'",
+            "options": [
+              "Stella -> Stella's",
+              "brother -> brothers",
+              "is -> are"
+            ],
+            "answer": "Stella -> Stella's"
+          }
+        ]
+      },
+      {
+        "title": "Unit 1 Achievement Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and identify: Who has got a short fair beard?",
+            "options": [
+              "Uncle Fred",
+              "Grandpa Star",
+              "Simon"
+            ],
+            "answer": "Uncle Fred"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out:",
+            "options": [
+              "granddaughter",
+              "grandson",
+              "parents",
+              "quiet"
+            ],
+            "answer": "quiet"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "Complete: 'Who's Stella's uncle?' - '______'",
+            "options": [
+              "He's Uncle Fred.",
+              "She's Aunt May.",
+              "Yes, he is."
+            ],
+            "answer": "He's Uncle Fred."
+          },
+          {
+            "type": "grammar",
+            "prompt": "Choose the correct sentence:",
+            "options": [
+              "She enjoys to read books.",
+              "She enjoys reading books.",
+              "She enjoy reading books."
+            ],
+            "answer": "She enjoys reading books."
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder: taking / He's / a / photo / son. / of / his",
+            "options": [
+              "He's taking a photo of his son.",
+              "He's photo taking a of his son.",
+              "A photo he's taking of his son."
+            ],
+            "answer": "He's taking a photo of his son."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the mistake: 'Simon wants riding his bike.'",
+            "options": [
+              "riding -> to ride",
+              "wants -> wanting",
+              "his -> her"
+            ],
+            "answer": "riding -> to ride"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "My family loves spending time outdoors. My uncle Fred is a (1) ____. He has got a fair (2) ____ and short hair. He (3) ____ riding his bike. My sister Stella is very (4) ____ and she loves reading science books.",
+          "bank": [
+            "farmer",
+            "beard",
+            "enjoys",
+            "clever",
+            "naughty"
+          ],
+          "answers": [
+            "farmer",
+            "beard",
+            "enjoys",
+            "clever"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Look at the picture of the family. Describe what Uncle Fred looks like and what he is doing.",
+          "options": [
+            "He has got a fair beard and is riding a bike.",
+            "He has got black hair and is reading."
+          ],
+          "answer": "He has got a fair beard and is riding a bike."
+        }
+      ],
+      "micSentences": [
+        "Uncle Fred has got a short fair beard.",
+        "Stella is clever and enjoys reading about science.",
+        "He is taking a photo of his son in the garden."
+      ]
+    }
+  },
+  {
+    "unit": 2,
+    "title": "Home sweet home",
+    "vnTitle": "Ngôi nhà thân yêu",
+    "icon": "🏡",
+    "color": "from-teal-500 to-emerald-500",
+    "quickReview": {
+      "keyVocab": [
+        "flat",
+        "village",
+        "stairs",
+        "basement",
+        "balcony",
+        "lift",
+        "city",
+        "address",
+        "balcony: ban công",
+        "basement: tầng hầm",
+        "downstairs: tầng dưới / dưới nhà",
+        "flat: căn hộ",
+        "lift: thang máy",
+        "stairs: cầu thang",
+        "upstairs: tầng trên / trên nhà",
+        "city: thành phố lớn",
+        "town: thị trấn",
+        "village: ngôi làng"
+      ],
+      "keySentences": [
+        "What's your address? It's 14 Green Street.",
+        "There is a lift in my flat.",
+        "We have got a small balcony.",
+        "What's your address? It's 14 High Street.",
+        "My house is in the village. It has got a kitchen downstairs.",
+        "He lives in a flat in the town.",
+        "She needs to use the lift because she can't climb the stairs."
+      ],
+      "tips": "1. Hỏi địa chỉ: What's your address?\n2. Dùng There is + danh từ số ít / There are + danh từ số nhiều.\n3. Phân biệt sống ở thành phố (in a city) và ngôi làng (in a village).\nMẹo ghi nhớ từ vựng vị trí trong nhà: 'upstairs' là đi lên tầng trên, 'downstairs' là đi xuống tầng dưới.\nMẹo phân biệt nơi chốn: 'city' là thành phố lớn, 'town' là thị trấn, 'village' là làng quê nhỏ."
+    },
+    "vocabulary": [
+      {
+        "word": "flat",
+        "meaning": "căn hộ"
+      },
+      {
+        "word": "village",
+        "meaning": "ngôi làng"
+      },
+      {
+        "word": "stairs",
+        "meaning": "cầu thang"
+      },
+      {
+        "word": "basement",
+        "meaning": "tầng hầm"
+      },
+      {
+        "word": "balcony",
+        "meaning": "ban công"
+      },
+      {
+        "word": "lift",
+        "meaning": "thang máy"
+      },
+      {
+        "word": "city",
+        "meaning": "thành phố"
+      },
+      {
+        "word": "upstairs",
+        "meaning": "tầng trên"
+      },
+      {
+        "word": "downstairs",
+        "meaning": "tầng dưới, dưới nhà"
+      },
+      {
+        "word": "town",
+        "meaning": "thị trấn"
+      },
+      {
+        "word": "floor",
+        "meaning": "sàn nhà, tầng (nhà)"
+      },
+      {
+        "word": "street",
+        "meaning": "con đường, phố"
+      },
+      {
+        "word": "address",
+        "meaning": "địa chỉ"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "There is / There are",
+        "rule": "Dùng There is cho 1 vật/người và There are cho từ 2 vật/người trở lên.",
+        "examples": [
+          "There is a lift in the building.",
+          "There are two bedrooms upstairs."
+        ]
+      },
+      {
+        "title": "Hỏi và trả lời về địa chỉ (What's your address?)",
+        "rule": "Dùng 'What's your address?' để hỏi địa chỉ và 'It's + [số nhà + tên đường]' để trả lời.",
+        "examples": [
+          "What's your address? - It's 14 High Street.",
+          "What's his address? - It's 20 Station Road."
+        ]
+      },
+      {
+        "title": "Thì Hiện tại đơn với 'have got / has got' & 'need / needs'",
+        "rule": "Mô tả đặc điểm ngôi nhà hoặc nhu cầu về nơi ở: S + have/has got + N; S + need/needs + N / to-V.",
+        "examples": [
+          "My house has got a beautiful garden.",
+          "This flat hasn't got a balcony.",
+          "He needs to use the lift to go to the top floor."
+        ]
+      },
+      {
+        "title": "Thì Hiện tại tiếp diễn (Present Continuous) chỉ hoạt động tại nhà",
+        "rule": "Mô tả hành động đang diễn ra tại các khu vực trong nhà: S + am/is/are + V-ing.",
+        "examples": [
+          "The girl is carrying a box up the stairs.",
+          "They are moving to their new house."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/əʊ/ (oa, ow)",
+        "words": [
+          "boat",
+          "coat",
+          "snow",
+          "window"
+        ],
+        "sentence": "Look out of the window at the snow!"
+      },
+      {
+        "sound": "ee",
+        "words": [
+          "sheep",
+          "street",
+          "green",
+          "sleep",
+          "tree"
+        ],
+        "sentence": "The green sheep sleeps in the street near the tree."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: My New Flat",
+        "script": "I live in a flat in the city. It is on the third floor. There is a big lift and a sunny balcony with flowers.",
+        "questions": [
+          {
+            "question": "Where does the speaker live?",
+            "options": [
+              "In a village",
+              "In a flat",
+              "On a farm"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What is on the balcony?",
+            "options": [
+              "Flowers",
+              "A dog",
+              "A bike"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Listen and order / match house descriptions",
+        "script": "Boy: I live in a flat in the town. It's got a lift and a balcony. I can see the street from my balcony!\nGirl: My home is in a village. It's a house with two floors. It's got a kitchen downstairs and bedrooms upstairs.",
+        "questions": [
+          {
+            "question": "Where does the boy live?",
+            "options": [
+              "In a house in a village",
+              "In a flat in the town",
+              "In a basement"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What has the boy's flat got?",
+            "options": [
+              "A garden and stairs",
+              "A lift and a balcony",
+              "A swimming pool"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where is the kitchen in the girl's house?",
+            "options": [
+              "Upstairs",
+              "In the basement",
+              "Downstairs"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Hỏi thăm nhà mới",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Hi! Do you live in a house or a flat?"
+          },
+          {
+            "role": "B",
+            "text": "I live in a flat in the city."
+          },
+          {
+            "role": "A",
+            "text": "Is there a lift in your building?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, there is a big lift."
+          },
+          {
+            "role": "A",
+            "text": "What is your favourite part of the flat?"
+          },
+          {
+            "role": "B",
+            "text": "I love the balcony because it is sunny!"
+          }
+        ]
+      },
+      {
+        "title": "Talking about your home and address",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Hello! Where do you live?"
+          },
+          {
+            "role": "B",
+            "text": "Hi! I live in a big flat in the town."
+          },
+          {
+            "role": "A",
+            "text": "What's your address?"
+          },
+          {
+            "role": "B",
+            "text": "It's 14 Star Street."
+          },
+          {
+            "role": "A",
+            "text": "Has your flat got a balcony?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, it has. I can see the park from the balcony."
+          },
+          {
+            "role": "A",
+            "text": "Do you go upstairs by lift or stairs?"
+          },
+          {
+            "role": "B",
+            "text": "We usually take the lift to the fifth floor."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "A House in the Village",
+        "passage": "Grandma lives in a small village. Her house has got two floors. Downstairs there is a kitchen and a living room. Upstairs there are two bedrooms. There is also a basement with old bikes.",
+        "glossary": [
+          {
+            "word": "village",
+            "meaning": "ngôi làng"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Where does Grandma live?",
+            "options": [
+              "City",
+              "Village",
+              "Town"
+            ],
+            "answer": "Village"
+          },
+          {
+            "type": "true_false",
+            "prompt": "There are three bedrooms upstairs.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Old bikes are in the ____.",
+            "options": [
+              "basement",
+              "kitchen",
+              "lift"
+            ],
+            "answer": "basement"
+          }
+        ]
+      },
+      {
+        "title": "Lenny's New Home",
+        "passage": "Lenny lives in a village in the country. There are five houses in his street. His house has got three floors. Lenny walks upstairs to his bedroom because there isn't a lift. The living room and the kitchen are downstairs. His house hasn't got a balcony, but it's got a beautiful garden with big green trees.",
+        "glossary": [
+          {
+            "word": "country",
+            "meaning": "nông thôn, miền quê"
+          },
+          {
+            "word": "floors",
+            "meaning": "tầng (nhà)"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Where does Lenny live?",
+            "options": [
+              "In a big city",
+              "In a village in the country",
+              "In a flat in town"
+            ],
+            "answer": "In a village in the country"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Lenny's house has got a lift.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Lenny's house hasn't got a balcony, but it's got a beautiful _____.",
+            "options": [
+              "garden",
+              "basement",
+              "lift"
+            ],
+            "answer": "garden"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Viết về ngôi nhà của bé",
+        "prompt": "Hãy viết 3 câu tả nhà của bé (house/flat, tầng, ban công...).",
+        "wordBank": [
+          "live",
+          "flat",
+          "house",
+          "balcony",
+          "stairs",
+          "There is"
+        ],
+        "sampleAnswer": "I live in a small flat. There is a sunny balcony. I like my bedroom."
+      },
+      {
+        "title": "Write about your home",
+        "prompt": "Write a short paragraph (30-40 words) about your house or flat. Mention where it is, what rooms/features it has got, and your favourite room.",
+        "wordBank": [
+          "live in",
+          "flat/house",
+          "city/town/village",
+          "downstairs",
+          "upstairs",
+          "balcony",
+          "lift",
+          "garden"
+        ],
+        "sampleAnswer": "I live in a flat in the city. My address is 25 Main Street. My flat has got three bedrooms upstairs and a kitchen downstairs. It has got a balcony, and I love watching the street from there."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 2",
+        "questions": [
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "stairs",
+              "basement",
+              "balcony",
+              "uncle"
+            ],
+            "answer": "uncle"
+          },
+          {
+            "type": "grammar",
+            "prompt": "There ____ two lifts in the hotel.",
+            "options": [
+              "is",
+              "are",
+              "am"
+            ],
+            "answer": "are"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: Do you live in a village? — B: ____",
+            "options": [
+              "No, in a city.",
+              "Yes, I am.",
+              "I'm nine."
+            ],
+            "answer": "No, in a city."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Tìm lỗi sai: 'There are a big garden.'",
+            "options": [
+              "are -> is",
+              "a -> an",
+              "big -> bigger"
+            ],
+            "answer": "are -> is"
+          }
+        ]
+      },
+      {
+        "title": "Unit 2 Assessment Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen to the description: 'The car is parked under the house in a room below the ground.' Which word is it?",
+            "options": [
+              "balcony",
+              "basement",
+              "stairs"
+            ],
+            "answer": "basement"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out:",
+            "options": [
+              "lift",
+              "stairs",
+              "balcony",
+              "village"
+            ],
+            "answer": "village"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "Complete the dialogue: 'What's your address?' - '____'",
+            "options": [
+              "I live in a flat.",
+              "It's 12 Park Road.",
+              "Yes, I have got a balcony."
+            ],
+            "answer": "It's 12 Park Road."
+          },
+          {
+            "type": "grammar",
+            "prompt": "Choose the correct sentence:",
+            "options": [
+              "My house have got a lift.",
+              "My house has got a lift.",
+              "My house is got a lift."
+            ],
+            "answer": "My house has got a lift."
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words: lives / in / She / flat / a / town / in / the .",
+            "options": [
+              "She lives in a flat in the town.",
+              "She in a flat lives in the town.",
+              "In the town lives she flat a in."
+            ],
+            "answer": "She lives in a flat in the town."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the mistake: 'He walk downstairs to the kitchen every morning.'",
+            "options": [
+              "walk -> walks",
+              "downstairs -> upstairs",
+              "kitchen -> balcony"
+            ],
+            "answer": "walk -> walks"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "My uncle lives in a big (1) ____ in the city. His address is 10 River Street. To get to his home on the 5th floor, we take the (2) ____. The flat has got a small (3) ____ where we can sit and drink tea.",
+          "answers": [
+            "flat",
+            "lift",
+            "balcony"
+          ],
+          "bank": [
+            "flat",
+            "lift",
+            "balcony",
+            "village",
+            "basement"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Your friend asks about your home.",
+          "options": [
+            "Tell them your address and describe whether you live in a house or a flat.",
+            "Tell them about your school playground.",
+            "Describe your favourite animal."
+          ],
+          "answer": "Tell them your address and describe whether you live in a house or a flat."
+        }
+      ],
+      "micSentences": [
+        "I live in a flat in the city.",
+        "What's your address?",
+        "Our house has got a kitchen downstairs.",
+        "We take the lift to the fourth floor."
+      ]
+    }
+  },
+  {
+    "unit": 3,
+    "title": "A day in the life",
+    "vnTitle": "Một ngày của bé",
+    "icon": "⏰",
+    "color": "from-amber-500 to-orange-500",
+    "quickReview": {
+      "keyVocab": [
+        "get up",
+        "have breakfast",
+        "catch the bus",
+        "do homework",
+        "go to bed",
+        "always",
+        "sometimes",
+        "never",
+        "wake up",
+        "have a shower",
+        "get dressed",
+        "get undressed",
+        "put on",
+        "take off",
+        "wash",
+        "brush teeth",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "before",
+        "after"
+      ],
+      "keySentences": [
+        "I always get up at seven o'clock.",
+        "He sometimes catches the bus to school.",
+        "How often do you read?",
+        "She wakes up at seven o'clock.",
+        "He catches the bus at eight o'clock.",
+        "What do you do before breakfast? I have a shower.",
+        "Simon never plays in the park on Mondays.",
+        "She sometimes plays football after school."
+      ],
+      "tips": "1. Trạng từ tần suất đứng trước động từ thường: I always brush my teeth.\n2. Với He/She/It thêm s/es: She gets up at 6.30.\nNhớ thêm -s/-es vào sau động từ đi với He/She/It trong thì hiện tại đơn.\nTrạng từ chỉ tần suất (always, sometimes, never) đứng trước động từ thường.\nPhân biệt phát âm đuôi -s/-es: /iz/ (dances), /z/ (plays), /s/ (eats)."
+    },
+    "vocabulary": [
+      {
+        "word": "get up",
+        "meaning": "thức dậy"
+      },
+      {
+        "word": "have breakfast",
+        "meaning": "ăn sáng"
+      },
+      {
+        "word": "catch the bus",
+        "meaning": "bắt xe buýt"
+      },
+      {
+        "word": "do homework",
+        "meaning": "làm bài tập"
+      },
+      {
+        "word": "go to bed",
+        "meaning": "đi ngủ"
+      },
+      {
+        "word": "always",
+        "meaning": "luôn luôn"
+      },
+      {
+        "word": "sometimes",
+        "meaning": "thỉnh thoảng"
+      },
+      {
+        "word": "never",
+        "meaning": "không bao giờ"
+      },
+      {
+        "word": "wake up",
+        "meaning": "thức dậy"
+      },
+      {
+        "word": "have a shower",
+        "meaning": "tắm vòi sen"
+      },
+      {
+        "word": "get dressed",
+        "meaning": "mặc quần áo"
+      },
+      {
+        "word": "get undressed",
+        "meaning": "cởi quần áo"
+      },
+      {
+        "word": "put on",
+        "meaning": "mặc vào, đeo vào"
+      },
+      {
+        "word": "take off",
+        "meaning": "cởi ra"
+      },
+      {
+        "word": "wash",
+        "meaning": "rửa, gội"
+      },
+      {
+        "word": "brush teeth",
+        "meaning": "chải răng"
+      },
+      {
+        "word": "Monday",
+        "meaning": "thứ Hai"
+      },
+      {
+        "word": "Tuesday",
+        "meaning": "thứ Ba"
+      },
+      {
+        "word": "Wednesday",
+        "meaning": "thứ Tư"
+      },
+      {
+        "word": "Thursday",
+        "meaning": "thứ Năm"
+      },
+      {
+        "word": "Friday",
+        "meaning": "thứ Sáu"
+      },
+      {
+        "word": "Saturday",
+        "meaning": "thứ Bảy"
+      },
+      {
+        "word": "Sunday",
+        "meaning": "Chủ Nhật"
+      },
+      {
+        "word": "before",
+        "meaning": "trước khi"
+      },
+      {
+        "word": "after",
+        "meaning": "sau khi"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Present simple & Adverbs of frequency",
+        "rule": "Dùng thì hiện tại đơn kèm always / sometimes / never để nói thói quen.",
+        "examples": [
+          "I always do my homework after dinner.",
+          "Simon never goes to bed late."
+        ]
+      },
+      {
+        "title": "Present Simple for daily routines (Thì hiện tại đơn chỉ thói quen)",
+        "rule": "Dùng để diễn tả thói quen hàng ngày. Với các chủ ngữ He, She, It, động từ phải thêm -s hoặc -es (ví dụ: wake -> wakes, catch -> catches, do -> does).",
+        "examples": [
+          "She wakes up at seven o'clock.",
+          "He catches the bus to school every day.",
+          "Stella does her homework after school."
+        ]
+      },
+      {
+        "title": "Prepositions of time: before & after (Giới từ chỉ thời gian: trước & sau)",
+        "rule": "Dùng 'before' (trước) và 'after' (sau) để sắp xếp thứ tự các hoạt động trong ngày.",
+        "examples": [
+          "What do you do before breakfast? I have a shower.",
+          "He gets dressed after breakfast.",
+          "Stella washes her hands before dinner."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/ɔː/ (or, aw)",
+        "words": [
+          "morning",
+          "sport",
+          "draw",
+          "walk"
+        ],
+        "sentence": "Every morning I walk to school."
+      },
+      {
+        "sound": "/iz/, /z/, /s/",
+        "words": [
+          "dances",
+          "catches",
+          "plays",
+          "cleans",
+          "eats",
+          "wakes"
+        ],
+        "sentence": "Owl dances at night and plays by the moon, He catches his food and eats before noon."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: Paul's Routine",
+        "script": "Paul gets up at seven o'clock every day. He always has breakfast with his mum. Then he catches the bus to school at half past seven.",
+        "questions": [
+          {
+            "question": "What time does Paul get up?",
+            "options": [
+              "6:00",
+              "7:00",
+              "8:00"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "How does he go to school?",
+            "options": [
+              "By bus",
+              "By bike",
+              "On foot"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Stella's Daily Routine",
+        "script": "Hello, my name is Stella. I wake up at seven o'clock every day. Before breakfast, I have a shower and wash my hands. Then I get dressed and put on my clothes. At eight o'clock, I catch the bus to school. After school, I do my homework. I go to bed at nine o'clock.",
+        "questions": [
+          {
+            "question": "What time does Stella wake up?",
+            "options": [
+              "At six o'clock",
+              "At seven o'clock",
+              "At eight o'clock"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What does Stella do before breakfast?",
+            "options": [
+              "She does homework",
+              "She catches the bus",
+              "She has a shower"
+            ],
+            "answer": 2
+          },
+          {
+            "question": "How does Stella go to school at eight o'clock?",
+            "options": [
+              "She catches the bus",
+              "She walks",
+              "She rides a bike"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "What time does Stella go to bed?",
+            "options": [
+              "At eight o'clock",
+              "At nine o'clock",
+              "At ten o'clock"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Thói quen buổi sáng",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What time do you get up?"
+          },
+          {
+            "role": "B",
+            "text": "I always get up at six thirty."
+          },
+          {
+            "role": "A",
+            "text": "Do you have breakfast at home?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, I always eat bread and drink milk."
+          },
+          {
+            "role": "A",
+            "text": "How do you go to school?"
+          },
+          {
+            "role": "B",
+            "text": "I usually catch the bus with my friends."
+          }
+        ]
+      },
+      {
+        "title": "Talking about daily routines",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What time do you wake up every day?"
+          },
+          {
+            "role": "B",
+            "text": "I wake up at seven o'clock in the morning."
+          },
+          {
+            "role": "A",
+            "text": "Do you have a shower before or after breakfast?"
+          },
+          {
+            "role": "B",
+            "text": "I always have a shower before breakfast."
+          },
+          {
+            "role": "A",
+            "text": "How do you go to school?"
+          },
+          {
+            "role": "B",
+            "text": "I catch the bus at eight o'clock."
+          },
+          {
+            "role": "A",
+            "text": "What do you do after school on Mondays?"
+          },
+          {
+            "role": "B",
+            "text": "I do my homework and then I sometimes play football."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "Anna's Busy Day",
+        "passage": "Anna gets up at seven o'clock. She has breakfast and catches the bus to school. In the afternoon, she does her homework. In the evening, she sometimes watches TV before she goes to bed at nine o'clock.",
+        "glossary": [
+          {
+            "word": "catch the bus",
+            "meaning": "bắt xe buýt"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "When does Anna do her homework?",
+            "options": [
+              "Morning",
+              "Afternoon",
+              "Night"
+            ],
+            "answer": "Afternoon"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Anna goes to bed at nine o'clock.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "True"
+          }
+        ]
+      },
+      {
+        "title": "Alisha's Day",
+        "passage": "Hello! My name is Alisha. I wake up early at seven o'clock every day. Then I get up and I have a shower. After that, I get dressed and go downstairs to have my breakfast. After breakfast, I go to school. My school starts at nine o'clock. I have lunch at school with my friends. School finishes at three o'clock and I go home. I have my dinner, then I do some homework and watch TV before bed. I go to bed at nine o'clock.",
+        "glossary": [
+          {
+            "word": "wake up",
+            "meaning": "thức dậy"
+          },
+          {
+            "word": "get dressed",
+            "meaning": "mặc quần áo"
+          },
+          {
+            "word": "finish",
+            "meaning": "kết thúc"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What time does Alisha wake up?",
+            "options": [
+              "At six o'clock",
+              "At seven o'clock",
+              "At nine o'clock"
+            ],
+            "answer": "At seven o'clock"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Alisha has lunch at home.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Alisha goes to bed at ____ o'clock.",
+            "options": [
+              "eight",
+              "nine",
+              "ten"
+            ],
+            "answer": "nine"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Viết về 1 ngày của bé",
+        "prompt": "Viết 3 câu về thói quen buổi sáng và buổi tối của bé.",
+        "wordBank": [
+          "get up",
+          "always",
+          "homework",
+          "sometimes",
+          "go to bed"
+        ],
+        "sampleAnswer": "I always get up at seven. I do my homework after school. I go to bed at nine."
+      },
+      {
+        "title": "My Daily Routine",
+        "prompt": "Write 4-5 sentences about your daily routine using the present simple, time, and adverbs of frequency (always, sometimes, never).",
+        "wordBank": [
+          "wake up",
+          "have a shower",
+          "get dressed",
+          "catch the bus",
+          "do homework",
+          "always",
+          "sometimes",
+          "never",
+          "at seven o'clock"
+        ],
+        "sampleAnswer": "I wake up at seven o'clock every day. I always have a shower before breakfast. After breakfast, I get dressed and catch the bus to school. After school, I do my homework. I sometimes watch TV before I go to bed at nine o'clock."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 3",
+        "questions": [
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "always",
+              "never",
+              "sometimes",
+              "basement"
+            ],
+            "answer": "basement"
+          },
+          {
+            "type": "grammar",
+            "prompt": "He ____ breakfast at 7 a.m.",
+            "options": [
+              "have",
+              "has",
+              "having"
+            ],
+            "answer": "has"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Sắp xếp: always / I / homework. / do / my",
+            "options": [
+              "I always do my homework.",
+              "Always I do my homework.",
+              "I do homework always my."
+            ],
+            "answer": "I always do my homework."
+          }
+        ]
+      },
+      {
+        "title": "Unit 3 Practice Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and choose: What time does the boy get dressed?",
+            "options": [
+              "At 6 o'clock",
+              "At 7 o'clock",
+              "At 8 o'clock"
+            ],
+            "answer": "At 7 o'clock"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out:",
+            "options": [
+              "wake up",
+              "get dressed",
+              "Monday",
+              "do homework"
+            ],
+            "answer": "Monday"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "Complete the dialogue: 'What do you do before dinner?' - '____'",
+            "options": [
+              "I wash my hands.",
+              "I go to bed.",
+              "I catch the bus."
+            ],
+            "answer": "I wash my hands."
+          },
+          {
+            "type": "grammar",
+            "prompt": "Choose the correct sentence:",
+            "options": [
+              "He always wake up at seven.",
+              "He always wakes up at seven.",
+              "He wakes always up at seven."
+            ],
+            "answer": "He always wakes up at seven."
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words: 'bus / catches / at / the / she / eight / o'clock .'",
+            "options": [
+              "She catches the bus at eight o'clock.",
+              "She at eight o'clock catches the bus.",
+              "Catches she the bus at eight o'clock."
+            ],
+            "answer": "She catches the bus at eight o'clock."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the mistake: 'Simon never play basketball on Wednesdays.'",
+            "options": [
+              "Simon",
+              "play",
+              "basketball",
+              "Wednesdays"
+            ],
+            "answer": "play"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "On Mondays Paul wakes up at (1) ____. He gets up and always has a shower. Then he gets dressed and goes to the kitchen for (2) ____. After breakfast he puts on his coat and goes to the bus stop to catch a (3) ____. He never walks to school. At four o'clock Paul comes home and does his (4) ____ before dinner.",
+          "answers": [
+            "eight o'clock",
+            "breakfast",
+            "bus",
+            "homework"
+          ],
+          "bank": [
+            "eight o'clock",
+            "breakfast",
+            "bus",
+            "homework",
+            "bedtime",
+            "shower"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Tell your teacher about what you do in the morning before going to school.",
+          "options": [
+            "I wake up at seven o'clock, have a shower, get dressed, and eat breakfast.",
+            "I watch TV all night and play games.",
+            "I go to sleep at nine o'clock."
+          ],
+          "answer": "I wake up at seven o'clock, have a shower, get dressed, and eat breakfast."
+        }
+      ],
+      "micSentences": [
+        "I wake up at seven o'clock every day.",
+        "Owl dances at night and plays by the moon.",
+        "He catches the bus to school in the morning.",
+        "She always does her homework after school."
+      ]
+    }
+  },
+  {
+    "unit": 4,
+    "title": "In the city",
+    "vnTitle": "Trong thành phố",
+    "icon": "🏙️",
+    "color": "from-violet-500 to-purple-500",
+    "quickReview": {
+      "keyVocab": [
+        "supermarket",
+        "hospital",
+        "bank",
+        "cinema",
+        "library",
+        "sports centre",
+        "swimming pool",
+        "park",
+        "bus station",
+        "market",
+        "hotel",
+        "car park",
+        "opposite",
+        "in front of",
+        "behind",
+        "next to",
+        "between"
+      ],
+      "keySentences": [
+        "Where is the library? It's next to the bank.",
+        "You must be quiet in the library.",
+        "Where's the park? It's in front of the swimming pool.",
+        "Where do you go to see a film? I go to the cinema to see a film.",
+        "Simon must be quiet in the library.",
+        "You mustn't run in the library."
+      ],
+      "tips": "1. Giới từ chỉ vị trí: next to (bên cạnh), opposite (đối diện), between (ở giữa).\n2. Dùng must / mustn't để nói quy tắc nơi công cộng.\nGhi nhớ các giới từ chỉ vị trí: opposite (đối diện), in front of (phía trước), behind (phía sau), next to (bên cạnh), between (ở giữa).\nPhân biệt động từ nguyên mẫu chỉ mục đích (to buy food, to see a film) và động từ khuyết thiếu chỉ nghĩa vụ must / mustn't.\nChú ý phát âm các từ chứa âm /eə/ viết dưới dạng ere (where, there), ear (bear, pear), air (hair, chair)."
+    },
+    "vocabulary": [
+      {
+        "word": "supermarket",
+        "meaning": "siêu thị"
+      },
+      {
+        "word": "hospital",
+        "meaning": "bệnh viện"
+      },
+      {
+        "word": "bank",
+        "meaning": "ngân hàng"
+      },
+      {
+        "word": "cinema",
+        "meaning": "rạp chiếu phim"
+      },
+      {
+        "word": "library",
+        "meaning": "thư viện"
+      },
+      {
+        "word": "sports centre",
+        "meaning": "trung tâm thể thao"
+      },
+      {
+        "word": "swimming pool",
+        "meaning": "bể bơi"
+      },
+      {
+        "word": "park",
+        "meaning": "công viên"
+      },
+      {
+        "word": "bus station",
+        "meaning": "trạm xe buýt"
+      },
+      {
+        "word": "market",
+        "meaning": "chợ"
+      },
+      {
+        "word": "hotel",
+        "meaning": "khách sạn"
+      },
+      {
+        "word": "car park",
+        "meaning": "bãi đỗ xe"
+      },
+      {
+        "word": "opposite",
+        "meaning": "đối diện"
+      },
+      {
+        "word": "in front of",
+        "meaning": "ở phía trước"
+      },
+      {
+        "word": "behind",
+        "meaning": "ở phía sau"
+      },
+      {
+        "word": "next to",
+        "meaning": "bên cạnh"
+      },
+      {
+        "word": "between",
+        "meaning": "ở giữa (hai vật/nơi)"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "must / mustn't (Quy tắc)",
+        "rule": "Dùng must (phải) và mustn't (không được) để nói quy tắc.",
+        "examples": [
+          "You must be quiet in the library.",
+          "You mustn't run in the hospital."
+        ]
+      },
+      {
+        "title": "Prepositions of place (Giới từ chỉ vị trí)",
+        "rule": "Sử dụng các giới từ in front of, behind, next to, between, opposite để chỉ vị trí của địa điểm trong thành phố.",
+        "examples": [
+          "The park is in front of the swimming pool.",
+          "What's opposite the cinema? The bus station.",
+          "The supermarket is between the bank and the library."
+        ]
+      },
+      {
+        "title": "Infinitive of purpose (Động từ nguyên mẫu chỉ mục đích)",
+        "rule": "Sử dụng cấu trúc 'go to [place] to [verb]' để giải thích mục đích đến một địa điểm.",
+        "examples": [
+          "Where do you go to see a film? I go to the cinema to see a film.",
+          "You go to the sports centre to play basketball.",
+          "We go to the supermarket to buy food."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/s/ vs /k/ (c)",
+        "words": [
+          "city",
+          "cinema",
+          "car",
+          "cat"
+        ],
+        "sentence": "Go to the cinema in the city by car."
+      },
+      {
+        "sound": "/eə/ (ere, ear, air)",
+        "words": [
+          "where",
+          "there",
+          "bear",
+          "pear",
+          "hair",
+          "chair",
+          "fair"
+        ],
+        "sentence": "Where's the bear with purple hair? He's over there, on the chair!"
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: In Town",
+        "script": "The library is next to the bank. You must be quiet in the library. The swimming pool is opposite the park.",
+        "questions": [
+          {
+            "question": "Where is the library?",
+            "options": [
+              "Next to the bank",
+              "In the park",
+              "Opposite the cinema"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Listening - Places in town and rules",
+        "script": "Boy: Excuse me, where do you go to read books?\nGirl: I go to the library. It's next to the bank.\nBoy: Can we talk loudly in the library?\nGirl: No, we mustn't! We must be quiet in the library.\nBoy: And where do you go to swim?\nGirl: I go to the swimming pool opposite the park.",
+        "questions": [
+          {
+            "question": "Where is the library?",
+            "options": [
+              "Next to the bank",
+              "Opposite the park",
+              "Behind the cinema"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "What must you do in the library?",
+            "options": [
+              "Talk loudly",
+              "Be quiet",
+              "Eat ice cream"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where is the swimming pool?",
+            "options": [
+              "Behind the hospital",
+              "Next to the market",
+              "Opposite the park"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Hỏi đường trong phố",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Excuse me, where is the bank?"
+          },
+          {
+            "role": "B",
+            "text": "It's next to the supermarket."
+          },
+          {
+            "role": "A",
+            "text": "Is there a library near here?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, it is opposite the park."
+          },
+          {
+            "role": "A",
+            "text": "Thank you very much!"
+          },
+          {
+            "role": "B",
+            "text": "You're welcome!"
+          }
+        ]
+      },
+      {
+        "title": "Speaking - Asking about places and rules in the city",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Excuse me, where's the supermarket?"
+          },
+          {
+            "role": "B",
+            "text": "It's between the bank and the library."
+          },
+          {
+            "role": "A",
+            "text": "Where do you go to watch films?"
+          },
+          {
+            "role": "B",
+            "text": "I go to the cinema to watch films."
+          },
+          {
+            "role": "A",
+            "text": "What must you do in the school library?"
+          },
+          {
+            "role": "B",
+            "text": "I must be quiet and listen to the teacher."
+          },
+          {
+            "role": "A",
+            "text": "Can we run in the library?"
+          },
+          {
+            "role": "B",
+            "text": "No, we mustn't run in the library!"
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "My Town",
+        "passage": "My town is very nice. There is a big supermarket and a cinema. My favourite place is the library. You must be quiet there.",
+        "glossary": [],
+        "questions": [
+          {
+            "type": "true_false",
+            "prompt": "You must shout in the library.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          }
+        ]
+      },
+      {
+        "title": "Jack's Saturday in the City",
+        "passage": "My name is Jack. I live in a house in a small village. My school is in a big city near my village. On Saturdays, I like going to the city with my family. We go to the big supermarket between the sports centre and the library to buy food. After shopping, I go to the library to read a good book. You must be quiet in the library! Sometimes my family goes to the cinema opposite the bus station to watch a fun film.",
+        "glossary": [
+          {
+            "word": "village",
+            "meaning": "làng quê"
+          },
+          {
+            "word": "city",
+            "meaning": "thành phố"
+          },
+          {
+            "word": "shopping",
+            "meaning": "đi mua sắm"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Where is the supermarket in the city?",
+            "options": [
+              "Between the sports centre and the library",
+              "Opposite the hospital",
+              "Next to the car park"
+            ],
+            "answer": "Between the sports centre and the library"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Jack must be quiet in the library.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "True"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "The cinema is opposite the _____ station.",
+            "options": [
+              "bus",
+              "train",
+              "car"
+            ],
+            "answer": "bus"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Viết về nơi bé thích ở thành phố",
+        "prompt": "Viết 3 câu tả 1 địa điểm trong thành phố.",
+        "wordBank": [
+          "supermarket",
+          "cinema",
+          "library",
+          "must",
+          "next to"
+        ],
+        "sampleAnswer": "I like the library. It is next to the park. You must be quiet there."
+      },
+      {
+        "title": "Writing - Rules in my town",
+        "prompt": "Write 3-4 sentences about a place in your town and what you must or mustn't do there.",
+        "wordBank": [
+          "library",
+          "swimming pool",
+          "cinema",
+          "must",
+          "mustn't",
+          "quiet",
+          "run",
+          "eat"
+        ],
+        "sampleAnswer": "In my town, there is a big library next to the bank. When I go to the library, I must be quiet. I mustn't eat food or run inside."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 4",
+        "questions": [
+          {
+            "type": "grammar",
+            "prompt": "You ____ be quiet in the library.",
+            "options": [
+              "must",
+              "mustn't",
+              "can't"
+            ],
+            "answer": "must"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "bank",
+              "cinema",
+              "hospital",
+              "cough"
+            ],
+            "answer": "cough"
+          }
+        ]
+      },
+      {
+        "title": "Unit 4 Test - In the city",
+        "questions": [
+          {
+            "type": "grammar",
+            "prompt": "Where do you go _____ buy food?",
+            "options": [
+              "to",
+              "for",
+              "at"
+            ],
+            "answer": "to"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the word with a different sound / meaning group:",
+            "options": [
+              "library",
+              "bank",
+              "bear",
+              "cinema"
+            ],
+            "answer": "bear"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: Where's the park? B: _____",
+            "options": [
+              "It's in front of the swimming pool.",
+              "I go there to play.",
+              "Yes, I must."
+            ],
+            "answer": "It's in front of the swimming pool."
+          },
+          {
+            "type": "grammar",
+            "prompt": "You _____ eat in the library. It's against the rules.",
+            "options": [
+              "mustn't",
+              "must",
+              "can"
+            ],
+            "answer": "mustn't"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words: quiet / must / in / be / You / library / the",
+            "options": [
+              "You must be quiet in the library.",
+              "You be quiet must in the library.",
+              "In the library you quiet must be."
+            ],
+            "answer": "You must be quiet in the library."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the incorrect part: 'She go to the cinema to see a film.'",
+            "options": [
+              "go",
+              "to the cinema",
+              "to see"
+            ],
+            "answer": "go"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "My town is very nice. There is a big (1) ____ where people buy food. Next to it, there is a (2) ____ where you can borrow books. You (3) ____ be quiet when you read inside.",
+          "answers": [
+            "supermarket",
+            "library",
+            "must"
+          ],
+          "bank": [
+            "supermarket",
+            "library",
+            "must",
+            "swimming pool",
+            "mustn't"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Your friend wants to know where to buy books and what the rule is.",
+          "options": [
+            "Go to the library or bookshop. You must be quiet.",
+            "Go to the swimming pool. You must swim.",
+            "Go to the hospital. You mustn't sleep."
+          ],
+          "answer": "Go to the library or bookshop. You must be quiet."
+        }
+      ],
+      "micSentences": [
+        "Where's the bank? It's opposite the library.",
+        "I go to the cinema to see a film.",
+        "You must be quiet in the library.",
+        "Where's the bear with purple hair? He's over there!"
+      ]
+    }
+  },
+  {
+    "unit": 5,
+    "title": "Fit and well",
+    "vnTitle": "Khỏe mạnh và năng động",
+    "icon": "💪",
+    "color": "from-pink-500 to-rose-500",
+    "quickReview": {
+      "keyVocab": [
+        "headache",
+        "stomach-ache",
+        "toothache",
+        "cough",
+        "temperature",
+        "cold",
+        "backache",
+        "doctor",
+        "a temperature",
+        "a cold",
+        "a cough",
+        "a headache",
+        "a toothache",
+        "a stomach-ache",
+        "an earache",
+        "a backache",
+        "eye",
+        "ear",
+        "tooth",
+        "stomach",
+        "back",
+        "climb",
+        "dance",
+        "hop",
+        "jump",
+        "run",
+        "skip",
+        "swim"
+      ],
+      "keySentences": [
+        "What's the matter? I've got a headache.",
+        "You must drink lots of water.",
+        "What's the matter? - He's got a cough.",
+        "She's got a temperature.",
+        "I've got a stomach-ache.",
+        "My eye hurts.",
+        "You must stay in bed.",
+        "She mustn't go out.",
+        "When you've got a stomach-ache, you mustn't eat burger and chips."
+      ],
+      "tips": "1. Hỏi sức khỏe: What's the matter?\n2. Trả lời: I've got a + tên bệnh (toothache, headache, cold...).\nSử dụng cấu trúc 'What's the matter?' để hỏi về tình trạng sức khỏe.\nDùng 'have/has got + a/an + bệnh' (VD: a cold, a temperature, an earache) hoặc 'My + bộ phận cơ thể + hurts' để miêu tả cơn đau.\nGhi nhớ cách dùng động từ khuyết thiếu 'must' (bắt buộc phải làm) và 'mustn't' (cấm/không được làm) khi đưa ra lời khuyên hoặc quy tắc chăm sóc sức khỏe.\nPhân biệt phát âm hai âm /z/ (she's, feels) và /v/ (they've, have)."
+    },
+    "vocabulary": [
+      {
+        "word": "headache",
+        "meaning": "đau đầu"
+      },
+      {
+        "word": "stomach-ache",
+        "meaning": "đau bụng"
+      },
+      {
+        "word": "toothache",
+        "meaning": "đau răng"
+      },
+      {
+        "word": "cough",
+        "meaning": "ho"
+      },
+      {
+        "word": "temperature",
+        "meaning": "sốt"
+      },
+      {
+        "word": "cold",
+        "meaning": "cảm lạnh"
+      },
+      {
+        "word": "a temperature",
+        "meaning": "bị sốt"
+      },
+      {
+        "word": "a cold",
+        "meaning": "bị cảm lạnh"
+      },
+      {
+        "word": "a cough",
+        "meaning": "bị ho"
+      },
+      {
+        "word": "a headache",
+        "meaning": "đau đầu"
+      },
+      {
+        "word": "a toothache",
+        "meaning": "đau răng"
+      },
+      {
+        "word": "a stomach-ache",
+        "meaning": "đau bụng"
+      },
+      {
+        "word": "an earache",
+        "meaning": "đau tai"
+      },
+      {
+        "word": "a backache",
+        "meaning": "đau lưng"
+      },
+      {
+        "word": "eye",
+        "meaning": "mắt"
+      },
+      {
+        "word": "ear",
+        "meaning": "tai"
+      },
+      {
+        "word": "tooth",
+        "meaning": "răng"
+      },
+      {
+        "word": "stomach",
+        "meaning": "bụng, dạ dày"
+      },
+      {
+        "word": "back",
+        "meaning": "lưng"
+      },
+      {
+        "word": "shoulder",
+        "meaning": "vai"
+      },
+      {
+        "word": "knee",
+        "meaning": "đầu gối"
+      },
+      {
+        "word": "toe",
+        "meaning": "ngón chân"
+      },
+      {
+        "word": "finger",
+        "meaning": "ngón tay"
+      },
+      {
+        "word": "climb",
+        "meaning": "leo, trèo"
+      },
+      {
+        "word": "dance",
+        "meaning": "nhảy múa"
+      },
+      {
+        "word": "hop",
+        "meaning": "nhảy lò cò"
+      },
+      {
+        "word": "jump",
+        "meaning": "nhảy cao/xa"
+      },
+      {
+        "word": "run",
+        "meaning": "chạy"
+      },
+      {
+        "word": "skip",
+        "meaning": "nhảy dây"
+      },
+      {
+        "word": "swim",
+        "meaning": "bơi"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "What's the matter? / I've got...",
+        "rule": "Hỏi và nói về vấn đề sức khỏe.",
+        "examples": [
+          "What's the matter?",
+          "I've got a stomach-ache."
+        ]
+      },
+      {
+        "title": "Must and mustn't for obligation and health advice (Động từ khuyết thiếu Must / Mustn't)",
+        "rule": "Dùng 'must + V (nguyên mẫu)' để diễn tả việc bắt buộc phải làm khi bị ốm. Dùng 'mustn't + V (nguyên mẫu)' để diễn tả việc cấm hoặc không nên làm.",
+        "examples": [
+          "You must stay in bed.",
+          "She mustn't go out when she's got a cold.",
+          "When you've got a stomach-ache, you mustn't eat burger and chips.",
+          "You must be quiet in the hospital."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/k/ (ch)",
+        "words": [
+          "headache",
+          "toothache",
+          "stomach-ache"
+        ],
+        "sentence": "He has got a bad toothache."
+      },
+      {
+        "sound": "/z/ and /v/",
+        "words": [
+          "she's",
+          "he's",
+          "feels",
+          "they've",
+          "have",
+          "live"
+        ],
+        "sentence": "He's got a cold and he's feeling ill - poor farmer Bill! The sheep ate all the cake - now they've got a stomach-ache!"
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: At the Doctor",
+        "script": "Sam feels sick today. He has got a temperature and a cough. The doctor says he must stay in bed and drink water.",
+        "questions": [
+          {
+            "question": "What is the matter with Sam?",
+            "options": [
+              "Toothache",
+              "Temperature and cough",
+              "Backache"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "At the doctor's office",
+        "script": "Doctor: Hello Stella, hello Simon. What's the matter with Stella?\nMrs Star: She's got a temperature and a bad cough.\nDoctor: I see. Stella, you must stay in bed today and drink lots of water. You mustn't go to school.\nMrs Star: What about Simon?\nDoctor: Simon isn't ill, but he must look after his sister!",
+        "questions": [
+          {
+            "question": "What's the matter with Stella?",
+            "options": [
+              "She's got a toothache.",
+              "She's got a temperature and a cough.",
+              "She's got a backache."
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What must Stella do?",
+            "options": [
+              "She must stay in bed and drink water.",
+              "She must go to school.",
+              "She must play in the park."
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Can Stella go to school today?",
+            "options": [
+              "Yes, she can.",
+              "No, she mustn't.",
+              "Yes, with Simon."
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Hỏi thăm khi ốm",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What's the matter, Ben?"
+          },
+          {
+            "role": "B",
+            "text": "I've got a headache."
+          },
+          {
+            "role": "A",
+            "text": "Oh no! Have you got a temperature?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, a little bit."
+          },
+          {
+            "role": "A",
+            "text": "You must rest and drink water."
+          },
+          {
+            "role": "B",
+            "text": "Thank you. I will!"
+          }
+        ]
+      },
+      {
+        "title": "Talking about illnesses and giving advice",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What's the matter with you, Ben?"
+          },
+          {
+            "role": "B",
+            "text": "I've got a stomach-ache."
+          },
+          {
+            "role": "A",
+            "text": "Oh dear! Did you eat a lot of cakes?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, I ate chocolate cakes at the party."
+          },
+          {
+            "role": "A",
+            "text": "You must rest now. You mustn't eat burgers or chips."
+          },
+          {
+            "role": "B",
+            "text": "Can I drink some warm water?"
+          },
+          {
+            "role": "A",
+            "text": "Yes, you can. And you must stay in bed."
+          },
+          {
+            "role": "B",
+            "text": "Thank you. I'll go to bed now."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "Stay Healthy",
+        "passage": "To stay healthy, you must eat fruit and vegetables. You mustn't eat too many sweets or you will get a toothache.",
+        "glossary": [],
+        "questions": [
+          {
+            "type": "fill_blank",
+            "prompt": "Too many sweets cause a ____.",
+            "options": [
+              "toothache",
+              "park",
+              "lift"
+            ],
+            "answer": "toothache"
+          }
+        ]
+      },
+      {
+        "title": "Lock and Key and the Toothache Painting",
+        "passage": "Lock and Key are at their detective agency. Miss Rich calls them because she has a big party and needs someone to look after her beautiful painting called 'The Toothache'. At the party, Key sees a lot of delicious cakes. He eats lemon cake, apple cake, and chocolate cake. Later, Key gets a terrible stomach-ache. While Key is ill, someone steals Miss Rich's painting!",
+        "glossary": [
+          {
+            "word": "detective agency",
+            "meaning": "văn phòng thám tử"
+          },
+          {
+            "word": "toothache",
+            "meaning": "đau răng"
+          },
+          {
+            "word": "stomach-ache",
+            "meaning": "đau bụng"
+          },
+          {
+            "word": "steal",
+            "meaning": "trộm, lấy cắp"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the name of Miss Rich's painting?",
+            "options": [
+              "The Headache",
+              "The Toothache",
+              "The Cold"
+            ],
+            "answer": "The Toothache"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Key only ate one piece of cake at the party.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Key gets a bad ________ after eating too many cakes.",
+            "options": [
+              "stomach-ache",
+              "headache",
+              "toothache"
+            ],
+            "answer": "stomach-ache"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Lời khuyên sức khỏe",
+        "prompt": "Viết 3 câu khuyên bạn khi bị ốm.",
+        "wordBank": [
+          "must",
+          "mustn't",
+          "water",
+          "bed",
+          "sweets"
+        ],
+        "sampleAnswer": "You must drink water. You must rest in bed. You mustn't eat sweets."
+      },
+      {
+        "title": "Giving health advice for a sick friend",
+        "prompt": "Write 3-4 sentences giving advice to a friend who has got a cold and a cough. Use 'must' and 'mustn't'.",
+        "wordBank": [
+          "cold",
+          "cough",
+          "temperature",
+          "must",
+          "mustn't",
+          "stay in bed",
+          "drink water",
+          "go out"
+        ],
+        "sampleAnswer": "My friend has got a cold and a cough. He must stay in bed and keep warm. He must drink lots of hot water. He mustn't go out or play football in the rain."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 5",
+        "questions": [
+          {
+            "type": "dialogue",
+            "prompt": "A: What's the matter? — B: ____",
+            "options": [
+              "I've got a cold.",
+              "It's a bus.",
+              "Yes, please."
+            ],
+            "answer": "I've got a cold."
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "headache",
+              "cough",
+              "toothache",
+              "waterfall"
+            ],
+            "answer": "waterfall"
+          }
+        ]
+      },
+      {
+        "title": "Unit 5 Practice Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and identify: What's the matter with Clare?",
+            "options": [
+              "She's got a toothache.",
+              "She's got a cold and a tissue.",
+              "She's got an earache."
+            ],
+            "answer": "She's got a cold and a tissue."
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out: temperature, cough, cold, shoulder",
+            "options": [
+              "temperature",
+              "cough",
+              "cold",
+              "shoulder"
+            ],
+            "answer": "shoulder"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: What's the matter with you? B: ________.",
+            "options": [
+              "I've got a headache.",
+              "I go to school.",
+              "It's on the table."
+            ],
+            "answer": "I've got a headache."
+          },
+          {
+            "type": "grammar",
+            "prompt": "When you have got a temperature, you ________ go to school.",
+            "options": [
+              "must",
+              "mustn't",
+              "can"
+            ],
+            "answer": "mustn't"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words: stay / bed / must / You / in .",
+            "options": [
+              "You must stay in bed.",
+              "Must stay you in bed.",
+              "You stay must in bed."
+            ],
+            "answer": "You must stay in bed."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the incorrect part: 'My eye hurt because I can't read.'",
+            "options": [
+              "eye hurt -> eye hurts",
+              "because -> so",
+              "can't -> can"
+            ],
+            "answer": "eye hurt -> eye hurts"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "When people get ill, they often go to the (1) ____ to see a doctor. If you have got a (2) ____, the doctor will tell you to stay in bed. You (3) ____ drink warm water and get plenty of rest. You (4) ____ run outside when it is cold.",
+          "answers": [
+            "hospital",
+            "temperature",
+            "must",
+            "mustn't"
+          ],
+          "bank": [
+            "hospital",
+            "temperature",
+            "must",
+            "mustn't",
+            "cinema",
+            "park"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Your friend has got a stomach-ache. What advice do you give him?",
+          "options": [
+            "You must eat more chocolate cakes.",
+            "You must rest and you mustn't eat burger and chips.",
+            "You must run in the park."
+          ],
+          "answer": "You must rest and you mustn't eat burger and chips."
+        }
+      ],
+      "micSentences": [
+        "What's the matter? I've got a headache.",
+        "Stella must stay in bed because she has got a temperature.",
+        "When you have got a stomach-ache, you mustn't eat sweets."
+      ]
+    }
+  },
+  {
+    "unit": 6,
+    "title": "A day in the country",
+    "vnTitle": "Một ngày ở miền quê",
+    "icon": "🌳",
+    "color": "from-green-500 to-emerald-600",
+    "quickReview": {
+      "keyVocab": [
+        "countryside",
+        "waterfall",
+        "picnic",
+        "forest",
+        "river",
+        "lake",
+        "field",
+        "leaf",
+        "grass",
+        "leaves",
+        "plant",
+        "rock",
+        "bad",
+        "cold",
+        "fat",
+        "hot",
+        "hungry",
+        "loud",
+        "quiet",
+        "strong",
+        "thin",
+        "thirsty",
+        "tired",
+        "weak"
+      ],
+      "keySentences": [
+        "Shall I make a picnic? Yes, please.",
+        "Let's go to the waterfall.",
+        "What do you want to do in the countryside? I want to have a picnic.",
+        "Shall I help you with the blanket? Yes, please.",
+        "Shall I get you a drink? No, thank you.",
+        "They are having a picnic in the forest next to the lake."
+      ],
+      "tips": "1. Đề nghị giúp đỡ: Shall I + V?\n2. Rủ rê: Let's + V.\nGhi nhớ các từ vựng chỉ cảnh quan thiên nhiên: field, forest, lake, river, waterfall.\nPhân biệt tính từ miêu tả cảm giác và tính chất: hungry/thirsty, hot/cold, strong/weak, loud/quiet.\nSử dụng cấu trúc 'Shall I...?' để đưa ra lời đề nghị giúp đỡ lịch sự.\nChú ý cách phát âm âm /r/ trong các từ như river, forest, grass, bread, grapes."
+    },
+    "vocabulary": [
+      {
+        "word": "countryside",
+        "meaning": "nông thôn, miền quê"
+      },
+      {
+        "word": "waterfall",
+        "meaning": "thác nước"
+      },
+      {
+        "word": "picnic",
+        "meaning": "chuyến dã ngoại"
+      },
+      {
+        "word": "forest",
+        "meaning": "khu rừng"
+      },
+      {
+        "word": "river",
+        "meaning": "dòng sông"
+      },
+      {
+        "word": "lake",
+        "meaning": "hồ nước"
+      },
+      {
+        "word": "field",
+        "meaning": "cánh đồng"
+      },
+      {
+        "word": "grass",
+        "meaning": "bãi cỏ / cỏ"
+      },
+      {
+        "word": "leaf",
+        "meaning": "chiếc lá (số nhiều: leaves)"
+      },
+      {
+        "word": "plant",
+        "meaning": "cây cối / thực vật"
+      },
+      {
+        "word": "rock",
+        "meaning": "hòn đá / tảng đá"
+      },
+      {
+        "word": "bad",
+        "meaning": "tệ / xấu"
+      },
+      {
+        "word": "cold",
+        "meaning": "lạnh"
+      },
+      {
+        "word": "fat",
+        "meaning": "mập / béo"
+      },
+      {
+        "word": "hot",
+        "meaning": "nóng"
+      },
+      {
+        "word": "hungry",
+        "meaning": "đói"
+      },
+      {
+        "word": "loud",
+        "meaning": "ồn ào / to tiếng"
+      },
+      {
+        "word": "quiet",
+        "meaning": "yên tĩnh / khẽ khàng"
+      },
+      {
+        "word": "strong",
+        "meaning": "khỏe mạnh"
+      },
+      {
+        "word": "thin",
+        "meaning": "gầy / mỏng"
+      },
+      {
+        "word": "thirsty",
+        "meaning": "khát nước"
+      },
+      {
+        "word": "tired",
+        "meaning": "mệt mỏi"
+      },
+      {
+        "word": "weak",
+        "meaning": "yếu đuối"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Shall I / Let's",
+        "rule": "Dùng Shall I để đề nghị làm gì giúp ai, Let's để rủ cùng làm.",
+        "examples": [
+          "Shall I carry the bag?",
+          "Let's have a picnic by the lake!"
+        ]
+      },
+      {
+        "title": "Present continuous for countryside activities (Thì hiện tại tiếp diễn)",
+        "rule": "Sử dụng S + am/is/are + V-ing để miêu tả các hoạt động đang diễn ra trong chuyến đi dã ngoại ở miền quê.",
+        "examples": [
+          "They are sitting on the grass near the river.",
+          "Stella is drawing the leaves of the plant.",
+          "The ducks are swimming in the lake."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/iː/ (ea, ee)",
+        "words": [
+          "leaf",
+          "tree",
+          "green",
+          "beach"
+        ],
+        "sentence": "See the green leaves on the tree."
+      },
+      {
+        "sound": "/r/",
+        "words": [
+          "river",
+          "forest",
+          "grass",
+          "bread",
+          "grapes",
+          "crocodile",
+          "run"
+        ],
+        "sentence": "Parrots sit on the grass by the river in the forest."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: The Picnic",
+        "script": "Today we are in the countryside. We are having a picnic near the river. There is a beautiful waterfall behind the forest.",
+        "questions": [
+          {
+            "question": "Where is the picnic?",
+            "options": [
+              "Near the river",
+              "In the city",
+              "At school"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "A Day in the Countryside",
+        "script": "Boy: Look! The Star family is at the lake. Stella is drawing plants and green leaves. Simon is playing near the waterfall. Grandpa is fishing in the river. Suzy is sitting on the grass, eating a sandwich. She says, 'Shall I give some bread to the ducks?'",
+        "questions": [
+          {
+            "question": "What is Stella drawing?",
+            "options": [
+              "Rocks and trees",
+              "Plants and leaves",
+              "Fish in the river"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where is Simon playing?",
+            "options": [
+              "Near the waterfall",
+              "In the forest",
+              "On the mountain"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "What is Suzy eating?",
+            "options": [
+              "An apple",
+              "A cake",
+              "A sandwich"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Đi dã ngoại",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Let's go to the countryside today!"
+          },
+          {
+            "role": "B",
+            "text": "Great idea! Shall I make some sandwiches?"
+          },
+          {
+            "role": "A",
+            "text": "Yes, please! And I will bring water."
+          },
+          {
+            "role": "B",
+            "text": "Where should we sit?"
+          },
+          {
+            "role": "A",
+            "text": "Let's sit near the waterfall."
+          },
+          {
+            "role": "B",
+            "text": "Awesome! Let's go!"
+          }
+        ]
+      },
+      {
+        "title": "Planning a Countryside Picnic",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What do you want to do in the countryside?"
+          },
+          {
+            "role": "B",
+            "text": "I want to have a picnic near the lake."
+          },
+          {
+            "role": "A",
+            "text": "Great idea! Shall I carry the big picnic box?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, please. It's heavy."
+          },
+          {
+            "role": "A",
+            "text": "Look at the sun! Are you hot and thirsty?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, I am. Shall I get some cold water for us?"
+          },
+          {
+            "role": "A",
+            "text": "Yes, please. Let's sit on the grass under the tree."
+          },
+          {
+            "role": "B",
+            "text": "Listen! The birds in the forest are singing."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "A Day in the Forest",
+        "passage": "Sam and Lily went to the countryside. They walked through a green forest and saw a tall waterfall. They had a nice picnic beside the river.",
+        "glossary": [],
+        "questions": [
+          {
+            "type": "true_false",
+            "prompt": "They saw a tall waterfall.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "True"
+          }
+        ]
+      },
+      {
+        "title": "The Countryside Trip",
+        "passage": "Today, Charlie and his family are visiting the countryside. They park their car near a big green field and walk into the forest. There is a clean river next to a beautiful waterfall. Charlie's sister feels tired, so she sits on a towel on the grass. Charlie is hungry, so he gets some bread and fruits from the picnic basket. A duck from the lake comes near them. Charlie asks, 'Shall I feed the duck?' His mum smiles and says, 'Yes, please!'",
+        "glossary": [
+          {
+            "word": "countryside",
+            "meaning": "miền quê"
+          },
+          {
+            "word": "towel",
+            "meaning": "khăn lau / khăn trải"
+          },
+          {
+            "word": "basket",
+            "meaning": "giỏ / giỏ dã ngoại"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Where do Charlie and his family walk into?",
+            "options": [
+              "The city centre",
+              "The forest",
+              "The supermarket"
+            ],
+            "answer": "The forest"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Charlie's sister is feeling strong and energetic.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Charlie gets some bread and fruits from the picnic ____.",
+            "options": [
+              "basket",
+              "box",
+              "bag"
+            ],
+            "answer": "basket"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Chuyến dã ngoại",
+        "prompt": "Viết 3 câu về chuyến đi chơi miền quê.",
+        "wordBank": [
+          "countryside",
+          "picnic",
+          "forest",
+          "river",
+          "waterfall"
+        ],
+        "sampleAnswer": "We went to the countryside. We saw a tall waterfall. We had a picnic near the river."
+      },
+      {
+        "title": "My Countryside Adventure",
+        "prompt": "Write a short paragraph about your trip to the countryside using the given word bank.",
+        "wordBank": [
+          "countryside",
+          "forest",
+          "river",
+          "picnic",
+          "grass",
+          "Shall I"
+        ],
+        "sampleAnswer": "I love going to the countryside on weekends. Last Sunday, my family went to a beautiful forest. We sat on the green grass next to a clear river and had a picnic. I asked my dad, 'Shall I help you unpack the food?' We saw many birds and green plants. It was a wonderful day!"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 6",
+        "questions": [
+          {
+            "type": "grammar",
+            "prompt": "____ I make some juice?",
+            "options": [
+              "Shall",
+              "Am",
+              "Do"
+            ],
+            "answer": "Shall"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "forest",
+              "river",
+              "lake",
+              "parrot"
+            ],
+            "answer": "parrot"
+          }
+        ]
+      },
+      {
+        "title": "Unit 6 Practice Assessment",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and identify: Where is Grandpa fishing?",
+            "options": [
+              "In the swimming pool",
+              "In the river",
+              "In the sea"
+            ],
+            "answer": "In the river"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Which word does not belong to nature/landscape?",
+            "options": [
+              "forest",
+              "waterfall",
+              "hospital",
+              "lake"
+            ],
+            "answer": "hospital"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: 'I'm cold.' - B: '____ I get you a jacket?'",
+            "options": [
+              "Must",
+              "Shall",
+              "Do",
+              "Can't"
+            ],
+            "answer": "Shall"
+          },
+          {
+            "type": "grammar",
+            "prompt": "Choose the correct answer: 'Look! The ducks ____ in the lake.'",
+            "options": [
+              "is swimming",
+              "are swimming",
+              "swim",
+              "swam"
+            ],
+            "answer": "are swimming"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words: help / I / you / with / box / the / Shall / ?",
+            "options": [
+              "Shall I help you with the box?",
+              "I shall help you with the box?",
+              "Shall help I you with box?"
+            ],
+            "answer": "Shall I help you with the box?"
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the error: 'Shall I getting you some water?'",
+            "options": [
+              "getting -> get",
+              "some -> a",
+              "you -> your"
+            ],
+            "answer": "getting -> get"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "Many people like visiting the (1) ____ at the weekend. You can walk in the green (2) ____ and see lots of trees and plants. Children like playing on the (3) ____ near the lake. If you are (4) ____, you can drink some fresh water.",
+          "answers": [
+            "countryside",
+            "forest",
+            "grass",
+            "thirsty"
+          ],
+          "bank": [
+            "countryside",
+            "forest",
+            "grass",
+            "thirsty",
+            "cinema",
+            "hospital"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Your friend says: 'I'm very hot and tired after walking in the forest.' Offer help using 'Shall I...?'",
+          "options": [
+            "Shall I get you a cold drink and a chair?",
+            "You mustn't sit down.",
+            "Where is the bus station?"
+          ],
+          "answer": "Shall I get you a cold drink and a chair?"
+        }
+      ],
+      "micSentences": [
+        "Shall I help you with the picnic blanket?",
+        "They are walking near the river in the forest.",
+        "Look at the green leaves on the plant!"
+      ]
+    }
+  },
+  {
+    "unit": 7,
+    "title": "World of animals",
+    "vnTitle": "Thế giới động vật",
+    "icon": "🐼",
+    "color": "from-cyan-500 to-blue-600",
+    "quickReview": {
+      "keyVocab": [
+        "bat",
+        "bear",
+        "dolphin",
+        "kangaroo",
+        "lion",
+        "panda",
+        "parrot",
+        "shark",
+        "whale",
+        "jellyfish",
+        "penguin",
+        "bigger",
+        "smaller",
+        "cleaner",
+        "dirtier",
+        "longer",
+        "quicker",
+        "stronger",
+        "weaker",
+        "better",
+        "worse"
+      ],
+      "keySentences": [
+        "A whale is bigger than a dolphin.",
+        "A lion is stronger than a cat.",
+        "Whales are bigger than penguins.",
+        "Dolphins are longer than whales.",
+        "Lions are quicker than pandas.",
+        "Which animal do you like? I like pandas.",
+        "Where do pandas live? They live in the forests and mountains in China."
+      ],
+      "tips": "1. So sánh hơn với tính từ ngắn: adj + -er + than (bigger than, taller than, faster than).\n2. Nhớ gấp đôi phụ âm cuối: big -> bigger, fat -> fatter.\nGhi nhớ cách thành lập tính từ so sánh hơn: tính từ ngắn thêm -er (cleaner, longer), tính từ kết thúc bằng nguyên âm + phụ âm thì gấp đôi phụ âm cuối (bigger, fatter, hotter), tính từ kết thúc bằng -y chuyển thành -ier (dirtier, hungrier, happier).\nNắm vững hai tính từ so sánh bất quy tắc trong bài: good -> better, bad -> worse.\nPhân biệt các cách viết phát âm âm /f/: f (fly, field), ff (giraffe), gh (cough, laugh), ph (dolphin, elephant)."
+    },
+    "vocabulary": [
+      {
+        "word": "bat",
+        "meaning": "con dơi"
+      },
+      {
+        "word": "bear",
+        "meaning": "con gấu"
+      },
+      {
+        "word": "dolphin",
+        "meaning": "cá heo"
+      },
+      {
+        "word": "kangaroo",
+        "meaning": "chuột túi"
+      },
+      {
+        "word": "lion",
+        "meaning": "sư tử"
+      },
+      {
+        "word": "panda",
+        "meaning": "gấu trúc"
+      },
+      {
+        "word": "parrot",
+        "meaning": "con vẹt"
+      },
+      {
+        "word": "whale",
+        "meaning": "cá voi"
+      },
+      {
+        "word": "jellyfish",
+        "meaning": "con sứa"
+      },
+      {
+        "word": "penguin",
+        "meaning": "chim cánh cụt"
+      },
+      {
+        "word": "shark",
+        "meaning": "con cá mập"
+      },
+      {
+        "word": "bigger",
+        "meaning": "to hơn / lớn hơn"
+      },
+      {
+        "word": "smaller",
+        "meaning": "nhỏ hơn"
+      },
+      {
+        "word": "cleaner",
+        "meaning": "sạch hơn"
+      },
+      {
+        "word": "dirtier",
+        "meaning": "bẩn hơn / dơ hơn"
+      },
+      {
+        "word": "longer",
+        "meaning": "dài hơn"
+      },
+      {
+        "word": "quicker",
+        "meaning": "nhanh hơn"
+      },
+      {
+        "word": "stronger",
+        "meaning": "khỏe hơn / mạnh hơn"
+      },
+      {
+        "word": "weaker",
+        "meaning": "yếu hơn"
+      },
+      {
+        "word": "better",
+        "meaning": "tốt hơn / hay hơn"
+      },
+      {
+        "word": "worse",
+        "meaning": "tệ hơn / dở hơn"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Comparatives (So sánh hơn)",
+        "rule": "So sánh 2 con vật/người: adj-er + than.",
+        "examples": [
+          "A whale is bigger than a shark.",
+          "A kangaroo is faster than a bear."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/f/ (ph)",
+        "words": [
+          "dolphin",
+          "elephant",
+          "photo"
+        ],
+        "sentence": "Take a photo of the dolphin and the elephant!"
+      },
+      {
+        "sound": "/f/ (spelt: f, ff, gh, ph)",
+        "words": [
+          "fly",
+          "field",
+          "forest",
+          "giraffe",
+          "cough",
+          "laugh",
+          "dolphin",
+          "elephant"
+        ],
+        "sentence": "The elephant and the dolphin laugh at the giraffe in the field."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: Animal Facts",
+        "script": "Look at the ocean animals. The whale is bigger than the dolphin. On land, the lion is stronger than the parrot.",
+        "questions": [
+          {
+            "question": "Which animal is bigger?",
+            "options": [
+              "Dolphin",
+              "Whale",
+              "Parrot"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Listening: Animal Project",
+        "script": "Simon and Stella are doing a project on animals on the computer. Simon likes whales and sharks because they live in the sea. Stella thinks pandas are better because they live in the forests in China and eat bamboo. Simon says lions are quicker than pandas, but Stella thinks pandas are cuter!",
+        "questions": [
+          {
+            "question": "What are Simon and Stella doing?",
+            "options": [
+              "A project on animals",
+              "A drawing of a city",
+              "Homework about sports"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Which animals live in the sea?",
+            "options": [
+              "Pandas and bears",
+              "Whales and sharks",
+              "Lions and kangaroos"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where do pandas live?",
+            "options": [
+              "In the sea",
+              "In the mountains of Australia",
+              "In the forests and mountains in China"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: So sánh con vật",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What is your favourite animal?"
+          },
+          {
+            "role": "B",
+            "text": "I love dolphins because they are clever."
+          },
+          {
+            "role": "A",
+            "text": "Are dolphins bigger than whales?"
+          },
+          {
+            "role": "B",
+            "text": "No! Whales are bigger than dolphins."
+          },
+          {
+            "role": "A",
+            "text": "What about lions and pandas?"
+          },
+          {
+            "role": "B",
+            "text": "Lions are faster than pandas!"
+          }
+        ]
+      },
+      {
+        "title": "Speaking: Comparing Wild Animals",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Which animal do you like best?"
+          },
+          {
+            "role": "B",
+            "text": "I like pandas. They're very cute."
+          },
+          {
+            "role": "A",
+            "text": "Where do they live?"
+          },
+          {
+            "role": "B",
+            "text": "They live in the forests and mountains in China."
+          },
+          {
+            "role": "A",
+            "text": "Are whales bigger than pandas?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, whales are much bigger than pandas!"
+          },
+          {
+            "role": "A",
+            "text": "Which animal is quicker, a lion or a panda?"
+          },
+          {
+            "role": "B",
+            "text": "A lion is quicker than a panda."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "Amazing Animals",
+        "passage": "Whales are the biggest animals in the sea. Dolphins are smaller than whales, and they are very clever. Pandas live in China and eat bamboo.",
+        "glossary": [],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What do pandas eat?",
+            "options": [
+              "Fish",
+              "Bamboo",
+              "Meat"
+            ],
+            "answer": "Bamboo"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Dolphins are bigger than whales.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          }
+        ]
+      },
+      {
+        "title": "Kangaroos",
+        "passage": "It isn't easy to see kangaroos because they only live in a country called Australia. They eat grass, but they don't need a lot of water. Kangaroos are different from other animals because they cannot run or walk. They hop! They are one of the only animals in the world that moves around in this way. Their two strong legs, huge feet and long tail help them jump very well.",
+        "glossary": [
+          {
+            "word": "Australia",
+            "meaning": "nước Úc"
+          },
+          {
+            "word": "grass",
+            "meaning": "cỏ"
+          },
+          {
+            "word": "hop",
+            "meaning": "nhảy lò cò / nhảy bằng hai chân"
+          },
+          {
+            "word": "tail",
+            "meaning": "cái đuôi"
+          }
+        ],
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Where do kangaroos live?",
+            "options": [
+              "China",
+              "Australia",
+              "Africa"
+            ],
+            "answer": "Australia"
+          },
+          {
+            "type": "true_false",
+            "prompt": "Kangaroos can run and walk easily.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Kangaroos use their two strong legs, huge feet and long ____ to jump.",
+            "options": [
+              "tail",
+              "teeth",
+              "ears"
+            ],
+            "answer": "tail"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "So sánh 2 con vật",
+        "prompt": "Viết 3 câu so sánh 2 con vật bé thích.",
+        "wordBank": [
+          "bigger",
+          "smaller",
+          "faster",
+          "than",
+          "whale",
+          "dolphin"
+        ],
+        "sampleAnswer": "A whale is bigger than a dolphin. A dolphin is cleverer than a shark. I love pandas."
+      },
+      {
+        "title": "My Favourite Wild Animal",
+        "prompt": "Write about your favourite wild animal (4-6 sentences). Describe what it looks like, where it lives, what it eats, and why you like it.",
+        "wordBank": [
+          "dolphin",
+          "sea",
+          "fish",
+          "clever",
+          "swim",
+          "quicker"
+        ],
+        "sampleAnswer": "My favourite wild animal is the dolphin. Dolphins live in the sea. They eat fish and small sea animals. They are very clever and friendly. Dolphins are quicker at swimming than many other sea creatures. I love watching dolphins swim and jump in the water."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 7",
+        "questions": [
+          {
+            "type": "grammar",
+            "prompt": "A whale is ____ than a dolphin.",
+            "options": [
+              "big",
+              "bigger",
+              "biggest"
+            ],
+            "answer": "bigger"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "whale",
+              "shark",
+              "dolphin",
+              "sunny"
+            ],
+            "answer": "sunny"
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Tìm lỗi sai: 'A lion is strong than a cat.'",
+            "options": [
+              "strong -> stronger",
+              "is -> are",
+              "than -> that"
+            ],
+            "answer": "strong -> stronger"
+          }
+        ]
+      },
+      {
+        "title": "Unit 7 End-of-Unit Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and select: Which animal is bigger?",
+            "options": [
+              "Whale",
+              "Penguin",
+              "Parrot"
+            ],
+            "answer": "Whale"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out: penguin, shark, panda, whale",
+            "options": [
+              "penguin",
+              "shark",
+              "panda",
+              "whale"
+            ],
+            "answer": "panda"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "A: Where do pandas live? - B: ____",
+            "options": [
+              "They live in China.",
+              "They eat fish.",
+              "Yes, they are."
+            ],
+            "answer": "They live in China."
+          },
+          {
+            "type": "grammar",
+            "prompt": "Lions are ____ than pandas.",
+            "options": [
+              "quick",
+              "quicker",
+              "quickest"
+            ],
+            "answer": "quicker"
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder: Whales / than / bigger / penguins / are .",
+            "options": [
+              "Whales are bigger than penguins.",
+              "Whales bigger are than penguins.",
+              "Bigger whales are than penguins."
+            ],
+            "answer": "Whales are bigger than penguins."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the error: Dolphins is longer than whales.",
+            "options": [
+              "is -> are",
+              "longer -> long",
+              "than -> that"
+            ],
+            "answer": "is -> are"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "Dolphins live in the (1) ____. They are very clever and (2) ____. They eat fish and are (3) ____ than penguins.",
+          "answers": [
+            "sea",
+            "friendly",
+            "quicker"
+          ],
+          "bank": [
+            "sea",
+            "friendly",
+            "quicker",
+            "forest",
+            "slower"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Your teacher asks you to compare a lion and a panda.",
+          "options": [
+            "A lion is quicker and stronger than a panda.",
+            "A lion is smaller than a panda.",
+            "A panda lives in the sea."
+          ],
+          "answer": "A lion is quicker and stronger than a panda."
+        }
+      ],
+      "micSentences": [
+        "Whales are bigger than penguins.",
+        "Dolphins live in the sea and eat fish.",
+        "A lion is quicker than a panda."
+      ]
+    }
+  },
+  {
+    "unit": 8,
+    "title": "Weather report",
+    "vnTitle": "Dự báo thời tiết",
+    "icon": "☀️",
+    "color": "from-sky-500 to-indigo-500",
+    "quickReview": {
+      "keyVocab": [
+        "sunny",
+        "rainy",
+        "windy",
+        "cloudy",
+        "snowy",
+        "wet",
+        "coat",
+        "scarf",
+        "sweater",
+        "cold",
+        "dry",
+        "hot",
+        "rainbow",
+        "raining",
+        "snowing",
+        "cloud",
+        "sun",
+        "wind",
+        "snow",
+        "rain",
+        "hat",
+        "gloves",
+        "swim shorts",
+        "T-shirt"
+      ],
+      "keySentences": [
+        "What was the weather like yesterday? It was sunny.",
+        "I was at the beach.",
+        "What's the weather like? It's sunny.",
+        "It was wet and windy yesterday.",
+        "They were out yesterday.",
+        "Where were you yesterday evening? I was at the sports centre."
+      ],
+      "tips": "1. Quá khứ đơn của to be: was (I/He/She/It) và were (You/We/They).\n2. Hỏi thời tiết hôm qua: What was the weather like yesterday?\nGhi nhớ cách mô tả thời tiết ở thì hiện tại (It's sunny/rainy/windy) và thì quá khứ (It was cold/snowy yesterday).\nPhân biệt sử dụng was (cho I, he, she, it, danh từ số ít) và were (cho you, we, they, danh từ số nhiều).\nNhớ nhóm từ vựng về trang phục phù hợp với thời tiết nóng (swim shorts, T-shirt) và thời tiết lạnh (coat, hat, gloves, scarf, sweater)."
+    },
+    "vocabulary": [
+      {
+        "word": "sunny",
+        "meaning": "có nắng"
+      },
+      {
+        "word": "rainy",
+        "meaning": "có mưa"
+      },
+      {
+        "word": "windy",
+        "meaning": "có gió"
+      },
+      {
+        "word": "cloudy",
+        "meaning": "nhiều mây"
+      },
+      {
+        "word": "snowy",
+        "meaning": "có tuyết"
+      },
+      {
+        "word": "wet",
+        "meaning": "ẩm ướt"
+      },
+      {
+        "word": "coat",
+        "meaning": "áo khoác"
+      },
+      {
+        "word": "scarf",
+        "meaning": "khăn quàng"
+      },
+      {
+        "word": "cold",
+        "meaning": "lạnh"
+      },
+      {
+        "word": "dry",
+        "meaning": "khô ráo"
+      },
+      {
+        "word": "hot",
+        "meaning": "nóng"
+      },
+      {
+        "word": "rainbow",
+        "meaning": "cầu vồng"
+      },
+      {
+        "word": "raining",
+        "meaning": "đang mưa"
+      },
+      {
+        "word": "snowing",
+        "meaning": "đang có tuyết rơi"
+      },
+      {
+        "word": "cloud",
+        "meaning": "đám mây"
+      },
+      {
+        "word": "sun",
+        "meaning": "mặt trời"
+      },
+      {
+        "word": "wind",
+        "meaning": "cơn gió"
+      },
+      {
+        "word": "snow",
+        "meaning": "tuyết"
+      },
+      {
+        "word": "rain",
+        "meaning": "cơn mưa"
+      },
+      {
+        "word": "hat",
+        "meaning": "nón / mũ"
+      },
+      {
+        "word": "gloves",
+        "meaning": "bao tay / găng tay"
+      },
+      {
+        "word": "sweater",
+        "meaning": "áo len"
+      },
+      {
+        "word": "swim shorts",
+        "meaning": "quần bơi"
+      },
+      {
+        "word": "T-shirt",
+        "meaning": "áo thun ngắn tay"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Past simple of 'to be' (was / were)",
+        "rule": "Dùng was cho chủ ngữ số ít và were cho chủ ngữ số nhiều khi nói về quá khứ.",
+        "examples": [
+          "It was windy yesterday.",
+          "We were at the park last Sunday."
+        ]
+      },
+      {
+        "title": "Asking about weather and past locations",
+        "rule": "Dùng 'What's the weather like?' để hỏi thời tiết hiện tại và 'Where were you yesterday?' để hỏi vị trí trong quá khứ.",
+        "examples": [
+          "What's the weather like at the beach? It's windy.",
+          "Where were you on Saturday? I was in the mountains with my family."
+        ]
+      }
+    ],
+    "phonics": [
+      {
+        "sound": "/w/ (w)",
+        "words": [
+          "windy",
+          "wet",
+          "weather",
+          "warm"
+        ],
+        "sentence": "It was wet and windy on Wednesday."
+      },
+      {
+        "sound": "Review of sounds: /aɪ/ (y/sky/fly), /iː/ (ee/bees), /eə/ (air/chair/bear), /aɪ/ (ai/paints)",
+        "words": [
+          "sunny",
+          "sky",
+          "bees",
+          "fly",
+          "giraffe",
+          "chair",
+          "watches",
+          "bear",
+          "paint",
+          "hair"
+        ],
+        "sentence": "In the sunny sky, bees dance and parrots fly. A giraffe's over there sitting on a red chair. He watches the bear paint frogs with no hair."
+      }
+    ],
+    "listening": [
+      {
+        "title": "Listening 1: Yesterday's Weather",
+        "script": "Yesterday it was cold and rainy in the morning. We were at home. In the afternoon, it was sunny and warm!",
+        "questions": [
+          {
+            "question": "What was the weather like in the morning?",
+            "options": [
+              "Sunny",
+              "Cold and rainy",
+              "Snowy"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "Where were they in the morning?",
+            "options": [
+              "At home",
+              "At the beach",
+              "In the park"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Holiday postcards & weather",
+        "script": "Meera: Dear Stella, I'm on holiday in the mountains. It's brilliant! It's cold and there's lots of snow. Look at my snowman!\nLenny: Dear Simon, I'm on holiday at the beach. It's hot and sunny! It's very dry here because it isn't raining. Look at me in my swim shorts!\nSimon and Stella: Dear Meera, We're on holiday in the countryside. It's windy and we can fly our kites. It's very wet too. It's raining now.",
+        "questions": [
+          {
+            "question": "Where is Meera on holiday?",
+            "options": [
+              "At the beach",
+              "In the mountains",
+              "In the countryside",
+              "At the lake"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What is the weather like in the mountains where Meera is?",
+            "options": [
+              "Hot and sunny",
+              "Cold with lots of snow",
+              "Windy and wet",
+              "Cloudy"
+            ],
+            "answer": 1
+          },
+          {
+            "question": "What is Lenny wearing at the beach?",
+            "options": [
+              "A coat and gloves",
+              "A sweater and scarf",
+              "Swim shorts",
+              "A hat and raincoat"
+            ],
+            "answer": 2
+          },
+          {
+            "question": "What can Simon and Stella do in the countryside?",
+            "options": [
+              "Make a snowman",
+              "Go swimming in the sea",
+              "Fly their kites",
+              "Have a picnic"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "title": "Cuộc trò chuyện: Thời tiết hôm qua",
+        "lines": [
+          {
+            "role": "A",
+            "text": "What was the weather like yesterday?"
+          },
+          {
+            "role": "B",
+            "text": "It was cold and windy."
+          },
+          {
+            "role": "A",
+            "text": "What did you wear?"
+          },
+          {
+            "role": "B",
+            "text": "I wore my coat and a red scarf."
+          },
+          {
+            "role": "A",
+            "text": "Were you in the park?"
+          },
+          {
+            "role": "B",
+            "text": "No, we were at home."
+          }
+        ]
+      },
+      {
+        "title": "Talking about yesterday's weather and holiday",
+        "lines": [
+          {
+            "role": "A",
+            "text": "Where were you yesterday?"
+          },
+          {
+            "role": "B",
+            "text": "I was in the mountains with my family."
+          },
+          {
+            "role": "A",
+            "text": "What was the weather like there?"
+          },
+          {
+            "role": "B",
+            "text": "It was cold and snowy yesterday."
+          },
+          {
+            "role": "A",
+            "text": "What were you wearing?"
+          },
+          {
+            "role": "B",
+            "text": "I was wearing a coat, a hat, gloves and a scarf."
+          },
+          {
+            "role": "A",
+            "text": "Was it fun?"
+          },
+          {
+            "role": "B",
+            "text": "Yes, it was brilliant! We made a big snowman."
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "title": "A Snowy Weekend",
+        "passage": "Last Saturday it was very snowy and cold. My brother and I were in the garden. We wore warm coats and scarves to make a big snowman.",
+        "glossary": [],
+        "questions": [
+          {
+            "type": "fill_blank",
+            "prompt": "They wore warm ____ and scarves.",
+            "options": [
+              "coats",
+              "shorts",
+              "hats"
+            ],
+            "answer": "coats"
+          },
+          {
+            "type": "true_false",
+            "prompt": "It was sunny last Saturday.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          }
+        ]
+      },
+      {
+        "title": "The weather",
+        "passage": "The weather changes at different times of year. When there are a lot of grey clouds in the sky, it often rains. When it is raining and sunny, we can sometimes see a rainbow. Rainbows are very beautiful because they have lots of colours. Sometimes you can see two rainbows in the sky. When it is hot and sunny, many people enjoy going to the beach. They go swimming and have picnics. But in some countries it gets very, very hot and people don't go outside in the afternoon. In the mountains it often snows when it is very cold. There is always snow on the top of some very big mountains.",
+        "glossary": [
+          {
+            "word": "weather",
+            "meaning": "thời tiết"
+          },
+          {
+            "word": "rainbow",
+            "meaning": "cầu vồng"
+          },
+          {
+            "word": "picnic",
+            "meaning": "chuyến dã ngoại"
+          },
+          {
+            "word": "mountain",
+            "meaning": "ngọn núi"
+          }
+        ],
+        "questions": [
+          {
+            "type": "fill_blank",
+            "prompt": "When there are a lot of grey clouds in the sky, it often ____.",
+            "options": [
+              "rains",
+              "snows",
+              "shines"
+            ],
+            "answer": "rains"
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What can we sometimes see when it is both raining and sunny?",
+            "options": [
+              "a snowman",
+              "a rainbow",
+              "a storm"
+            ],
+            "answer": "a rainbow"
+          },
+          {
+            "type": "true_false",
+            "prompt": "In some countries where it gets very hot, people go outside in the afternoon.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": "False"
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "title": "Viết về thời tiết hôm qua",
+        "prompt": "Viết 3 câu kể thời tiết hôm qua và bé đã ở đâu.",
+        "wordBank": [
+          "Yesterday",
+          "was",
+          "were",
+          "sunny",
+          "rainy",
+          "coat"
+        ],
+        "sampleAnswer": "Yesterday it was rainy and cold. I was at home with my family. I wore my sweater."
+      },
+      {
+        "title": "Write a holiday postcard",
+        "prompt": "Write a short postcard to a friend about your holiday. Mention where you are, what the weather is like, and what you are wearing.",
+        "wordBank": [
+          "holiday",
+          "beach",
+          "hot",
+          "sunny",
+          "swim shorts",
+          "swimming",
+          "brilliant"
+        ],
+        "sampleAnswer": "Dear Stella,\nI'm on holiday at the beach with my family. It's hot and sunny today! I'm wearing my swim shorts and swimming in the sea. It's brilliant!\nLove,\nLenny"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Đề Unit 8",
+        "questions": [
+          {
+            "type": "grammar",
+            "prompt": "Yesterday it ____ very sunny.",
+            "options": [
+              "is",
+              "was",
+              "were"
+            ],
+            "answer": "was"
+          },
+          {
+            "type": "grammar",
+            "prompt": "We ____ at the cinema last night.",
+            "options": [
+              "was",
+              "were",
+              "are"
+            ],
+            "answer": "were"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Odd one out:",
+            "options": [
+              "sunny",
+              "rainy",
+              "windy",
+              "coat"
+            ],
+            "answer": "coat"
+          }
+        ]
+      },
+      {
+        "title": "Unit 8 Assessment Test",
+        "questions": [
+          {
+            "type": "listening",
+            "prompt": "Listen and identify: Where is Meera making a snowman?",
+            "options": [
+              "At the beach",
+              "In the mountains",
+              "In the city",
+              "In the countryside"
+            ],
+            "answer": "In the mountains"
+          },
+          {
+            "type": "odd_one_out",
+            "prompt": "Choose the odd one out:",
+            "options": [
+              "sunny",
+              "cloudy",
+              "scarf",
+              "windy"
+            ],
+            "answer": "scarf"
+          },
+          {
+            "type": "dialogue",
+            "prompt": "Complete the dialogue: 'Where were you yesterday?' - 'I ___ at the beach.'",
+            "options": [
+              "was",
+              "were",
+              "is",
+              "are"
+            ],
+            "answer": "was"
+          },
+          {
+            "type": "grammar",
+            "prompt": "Choose the correct sentence:",
+            "options": [
+              "It was cold and windy yesterday.",
+              "It were cold and windy yesterday.",
+              "It is cold and windy yesterday."
+            ],
+            "answer": "It was cold and windy yesterday."
+          },
+          {
+            "type": "reorder",
+            "prompt": "Reorder the words to make a sentence: 'was / It / sunny / hot / and / yesterday .'",
+            "options": [
+              "It was hot and sunny yesterday.",
+              "Yesterday it hot was sunny and.",
+              "Hot and sunny it was yesterday."
+            ],
+            "answer": "It was hot and sunny yesterday."
+          },
+          {
+            "type": "error_spot",
+            "prompt": "Find the mistake: 'They was on holiday in the mountains yesterday.'",
+            "options": [
+              "was -> were",
+              "holiday -> holidays",
+              "mountains -> mountain"
+            ],
+            "answer": "was -> were"
+          }
+        ]
+      }
+    ],
+    "examExtras": {
+      "clozePassages": [
+        {
+          "text": "Last weekend, Meera (1) ____ in the mountains with her family. They were on (2) ____. There was a lot of (3) ____. Meera was wearing a coat, a hat and a (4) ____ under her coat. Everyone was happy because it was brilliant!",
+          "answers": [
+            "was",
+            "holiday",
+            "snow",
+            "scarf"
+          ],
+          "bank": [
+            "was",
+            "holiday",
+            "snow",
+            "scarf",
+            "were",
+            "swim shorts",
+            "hot"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "situation": "Look at the picture of the mountains in winter. What was the weather like yesterday?",
+          "options": [
+            "It was cold and snowy.",
+            "It was hot and sunny.",
+            "It was dry and windy."
+          ],
+          "answer": "It was cold and snowy."
+        }
+      ],
+      "micSentences": [
+        "It was cold and windy in the mountains yesterday.",
+        "In the sunny sky, bees dance and parrots fly.",
+        "We were on holiday at the beach and it was hot and sunny."
+      ]
+    }
+  }
+]
