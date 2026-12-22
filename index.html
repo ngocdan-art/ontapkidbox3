@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kid's Box 3 — Interactive English Learning (V4 • 6-Part Exam)</title>
+  <title>Kid's Box 3 — Interactive English Learning (V5 • 6-Part Exam)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@
         <div>
           <div class="flex items-center gap-1.5">
             <span class="font-black text-lg text-blue-700 leading-none">Kid's Box 3</span>
-            <span class="text-[10px] font-extrabold bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded-full">V4 • 6-Part</span>
+            <span class="text-[10px] font-extrabold bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded-full">V5 • 6-Part</span>
           </div>
           <div class="text-[11px] font-semibold text-slate-400">Interactive English Learning</div>
         </div>
@@ -562,8 +562,8 @@ const COURSES = [
 ];
 
 // ================= STATE & STORAGE =================
-const STORAGE_KEY = "kidsbox3_v4_data";
-const META_KEY = "kidsbox3_v4_meta";
+const STORAGE_KEY = "kidsbox3_v5_data";
+const META_KEY = "kidsbox3_v5_meta";
 
 function deepClone(obj) { return JSON.parse(JSON.stringify(obj)); }
 
@@ -667,7 +667,7 @@ function toast(msg) {
   el.textContent = msg;
   el.classList.remove("hidden");
   clearTimeout(window.__toastT);
-  window.__toastT = setTimeout(() => el.classList.add("hidden"), 2600);
+  window.__toastT = setTimeout(() => el.classList.add("hidden"), 2800);
 }
 function openModal(id) { document.getElementById(id).classList.remove("hidden"); }
 function closeModal(id) { document.getElementById(id).classList.add("hidden"); }
@@ -679,7 +679,12 @@ function confirmAction(msg, onOk) {
 function copyElText(elId) {
   const el = document.getElementById(elId);
   el.select();
-  navigator.clipboard.writeText(el.value).then(() => toast("Đã sao chép!"));
+  if (document.execCommand) {
+    try { document.execCommand("copy"); toast("Đã sao chép!"); return; } catch (e) {}
+  }
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(el.value).then(() => toast("Đã sao chép!"));
+  }
 }
 function escapeHtml(s) {
   return String(s || "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -765,6 +770,23 @@ function mergeUnitData(target, incoming) {
     const key = (t.title || "").trim().toLowerCase();
     if (key && !tSet.has(key)) { target.tests.push(t); tSet.add(key); added++; }
   });
+  // examExtras cho đề thi Giữa khóa / Cuối khóa (6 Part)
+  if (incoming.examExtras && typeof incoming.examExtras === "object") {
+    target.examExtras = target.examExtras || { clozePassages: [], speakingPrompts: [], micSentences: [] };
+    ["clozePassages", "speakingPrompts", "micSentences"].forEach(k => {
+      const arr = Array.isArray(incoming.examExtras[k]) ? incoming.examExtras[k] : [];
+      target.examExtras[k] = target.examExtras[k] || [];
+      const seen = new Set(target.examExtras[k].map(x => JSON.stringify(x).toLowerCase()));
+      arr.forEach(item => {
+        const sig = JSON.stringify(item).toLowerCase();
+        if (!seen.has(sig)) {
+          seen.add(sig);
+          target.examExtras[k].push(item);
+          added++;
+        }
+      });
+    });
+  }
   return added;
 }
 
@@ -966,7 +988,7 @@ function renderVocab(box, u) {
       <div id="flashMicResult" class="text-center text-xs font-bold mt-2 min-h-[18px]"></div>
     </div>
     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5">
-      ${list.map((v, i) => {
+      ${list.map(v => {
         const id = regTTS(v.word);
         return `<div class="p-3 rounded-2xl border border-slate-200 bg-slate-50/70 flex items-center justify-between gap-2">
           <div class="min-w-0">
@@ -1367,7 +1389,8 @@ CHỈ trả về JSON hợp lệ:
 }
 function importCustomMiniTest() {
   try {
-    const obj = JSON.parse(document.getElementById("customTestJsonInput").value.trim());
+    const cleaned = cleanJsonString(document.getElementById("customTestJsonInput").value);
+    const obj = JSON.parse(cleaned);
     const u = getActiveUnit();
     if (obj.unit && Number(obj.unit) !== u.unit) {
       return toast(`⚠️ Đề này ghi Unit ${obj.unit}, không khớp Unit ${u.unit} đang mở!`);
@@ -1397,7 +1420,7 @@ function switchMgrTab(tab) {
         <select id="importTargetUnit" class="px-3 py-1.5 rounded-xl border border-blue-200 text-xs font-bold bg-white">
           ${unitsData.map(u => `<option value="${u.unit}" ${u.unit===activeU.unit?'selected':''}>Unit ${u.unit}: ${escapeHtml(u.title)}</option>`).join("")}
         </select>
-        <span class="text-[11px] text-blue-600 font-semibold">(Hệ thống sẽ kiểm tra trường "unit" trong JSON để tránh nạp nhầm!)</span>
+        <span class="text-[11px] text-blue-600 font-semibold">(Hệ thống kiểm tra trường "unit" để tránh nạp nhầm!)</span>
       </div>
       <div class="flex flex-wrap items-center gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-200">
         <label class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold cursor-pointer">
@@ -1415,27 +1438,38 @@ function switchMgrTab(tab) {
   } else if (tab === "prompt") {
     const promptText =
 `Bạn là giáo viên tiếng Anh tiểu học soạn học liệu chuẩn Cambridge A1 Movers cho giáo trình Kid's Box 3 (New Generation).
-Hãy tạo dữ liệu JSON chuẩn schemaVersion "1.0.0" CHỈ cho Unit ${activeU.unit}: ${activeU.title}.
-TUYỆT ĐỐI KHÔNG lấy từ vựng, ngữ pháp, bài đọc, hội thoại, bài nghe, nói, viết của Unit khác.
+Đây là PROMPT DÙNG CHUNG cho cả 8 Unit. Hãy chờ Unit mục tiêu mà người dùng gửi ở lượt tiếp theo (VD: "Unit 1", "Unit 2", ...). Khi nhận được Unit N, CHỈ lấy dữ liệu thuộc Unit N trong nguồn NotebookLM, TUYỆT ĐỐI KHÔNG trộn nội dung của Unit khác.
 
-Bắt buộc gồm ĐỦ các mục sau:
-1. quickReview: { keyVocab: [], keySentences: [], tips: "Mỗi mẹo 1 dòng riêng biệt" }
-2. vocabulary: chỉ cần { word, meaning } (tiếng Anh và nghĩa tiếng Việt)
-3. grammar: { title, rule, examples: [] }
-4. phonics: { sound, words: [], sentence }
-5. listening: { title, script, questions: [{ question, options: [], answer: index }] } (mỗi bài 2-3 câu hỏi)
-6. speaking: { title, lines: [{ role: "A"|"B", text: "..." }] } (tối thiểu 6-8 câu đối thoại)
-7. reading: { title, passage, glossary: [{word,meaning}], questions: 5 câu hỗn hợp multiple_choice/true_false/fill_blank }
-8. writing: { title, prompt, wordBank: [], sampleAnswer } (2-3 bài viết)
-9. tests: { title, questions: [{type, prompt, options: [], answer}] } (đủ 6 dạng: listening, odd_one_out, dialogue, grammar, reorder, error_spot)
+NGUYÊN TẮC BẮT BUỘC:
+- Chỉ sử dụng kiến thức, từ vựng, mẫu câu, ngữ pháp, phonics và hoạt động có căn cứ trong hai cuốn sách đã cung cấp (Pupil’s Book và Activity Book).
+- KHÔNG tự thêm kiến thức ngoài sách, KHÔNG tự suy diễn nội dung bị thiếu và KHÔNG gán nội dung tự tạo thành nội dung của sách.
+- Kết hợp cả Pupil’s Book và Activity Book để bảo đảm không bỏ sót kiến thức và dạng bài luyện tập.
+- Nếu phần nào trong nguồn bị thiếu hoặc không tìm thấy, để mảng rỗng [] hoặc chuỗi rỗng "".
 
-Bắt buộc trả về đúng "unit": ${activeU.unit} trong JSON.`;
+Bắt buộc trả về 1 JSON hợp lệ (KHÔNG bọc markdown) với "unit": N và ĐỦ các mục phục vụ cả học theo Unit lẫn Thi Giữa khóa / Cuối khóa (6 Part):
+1. "quickReview": { "keyVocab": [], "keySentences": [], "tips": "Mỗi mẹo 1 dòng riêng biệt" }
+2. "vocabulary": [ { "word": "...", "meaning": "..." } ] (đầy đủ từ vựng của Unit trong 2 sách)
+3. "grammar": [ { "title": "...", "rule": "...", "examples": [] } ]
+4. "phonics": [ { "sound": "...", "words": [], "sentence": "..." } ]
+5. "listening": [ { "title": "...", "script": "...", "questions": [ { "question": "...", "options": ["..."], "answer": 0 } ] } ] (ưu tiên lấy từ bài nghe/hội thoại trong sách, answer là chỉ số 0..n-1)
+6. "speaking": [ { "title": "...", "lines": [ { "role": "A", "text": "..." }, { "role": "B", "text": "..." } ] } ] (6-8 lượt thoại bám sát mẫu câu trong sách)
+7. "reading": [ { "title": "...", "passage": "...", "glossary": [ { "word": "...", "meaning": "..." } ], "questions": [ { "type": "multiple_choice|true_false|fill_blank", "prompt": "...", "options": ["..."], "answer": "..." } ] } ]
+8. "writing": [ { "title": "...", "prompt": "...", "wordBank": [], "sampleAnswer": "..." } ]
+9. "tests": [ { "title": "...", "questions": [ { "type": "listening|odd_one_out|dialogue|grammar|reorder|error_spot", "prompt": "...", "options": ["..."], "answer": "..." } ] } ] (phủ đủ 6 dạng để bốc đề thi cuối khóa không trùng)
+10. "examExtras": {
+  "clozePassages": [ { "text": "... (1) ____ ... (2) ____ ...", "answers": ["..."], "bank": ["..."] } ],
+  "speakingPrompts": [ { "situation": "...", "options": ["..."], "answer": "..." } ],
+  "micSentences": [ "..." ]
+}`;
     body.innerHTML = `
-      <div class="flex items-center justify-between">
-        <span class="text-xs font-black text-blue-700">Prompt chuẩn JSON Schema v1.0.0 (Unit ${activeU.unit})</span>
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="text-xs font-black text-blue-700">Prompt chung cho mọi Unit (Schema v1.1 • 6-Part Exam)</span>
+          <p class="text-[11px] text-slate-500">Dán prompt này vào NotebookLM trước, sau đó nhắn <b>Unit 1</b> hoặc <b>Unit 2</b>...</p>
+        </div>
         <button onclick="copyElText('mgrPromptBox')" class="px-3 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-extrabold">📋 Copy 1 chạm</button>
       </div>
-      <textarea id="mgrPromptBox" readonly rows="13" class="w-full p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs font-mono">${escapeHtml(promptText)}</textarea>
+      <textarea id="mgrPromptBox" readonly rows="15" class="w-full p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs font-mono">${escapeHtml(promptText)}</textarea>
     `;
   } else {
     body.innerHTML = `
@@ -1459,11 +1493,10 @@ Bắt buộc trả về đúng "unit": ${activeU.unit} trong JSON.`;
     `;
   }
 }
+
 function cleanJsonString(raw) {
-  let s = String(raw || "").replace(/^﻿/, "").trim();
-  // Strip ```json ... ``` fences if pasted from NotebookLM
+  let s = String(raw || "").replace(/^\uFEFF/, "").trim();
   s = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
-  // Normalize smart quotes if any
   s = s.replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
   return s;
 }
@@ -1478,7 +1511,7 @@ function handleJsonFileSelect(ev) {
     const ta = document.getElementById("jsonImportText");
     if (ta) {
       ta.value = String(reader.result || "");
-      toast("Đã tải nội dung tệp " + file.name + ". Nhấn 'Nạp & Khử trùng thông minh' để áp dụng.");
+      toast("Đã tải tệp " + file.name + ". Nhấn 'Nạp & Khử trùng thông minh' để áp dụng.");
     }
   };
   reader.onerror = () => toast("❌ Không đọc được tệp JSON này!");
@@ -1488,15 +1521,12 @@ function handleJsonFileSelect(ev) {
 function runJsonImport() {
   try {
     const ta = document.getElementById("jsonImportText");
-    const rawText = ta ? ta.value : "";
-    const cleaned = cleanJsonString(rawText);
+    const cleaned = cleanJsonString(ta ? ta.value : "");
     if (!cleaned) {
       return toast("⚠️ Vui lòng chọn tệp .json hoặc dán nội dung JSON trước!");
     }
     const parsed = JSON.parse(cleaned);
     const selUnit = Number(document.getElementById("importTargetUnit").value);
-
-    // Support both single unit object and array of units
     const items = Array.isArray(parsed) ? parsed : [parsed];
     let totalAdded = 0;
     let matchedAny = false;
@@ -1537,6 +1567,7 @@ function runJsonImport() {
     toast("❌ Lỗi đọc JSON: " + (e && e.message ? e.message : "Kiểm tra lại cú pháp."));
   }
 }
+
 function resetSingleUnit(uNum) {
   confirmAction(`Xóa toàn bộ dữ liệu nạp thêm ở Unit ${uNum} và khôi phục mặc định?`, () => {
     const idx = unitsData.findIndex(u => u.unit === uNum);
@@ -1564,7 +1595,6 @@ function buildCourseExamSets(courseId) {
   const course = COURSES.find(c => c.id === courseId);
   const cUnits = unitsData.filter(u => course.units.includes(u.unit));
 
-  // Build up to 2 distinct sets if data allows
   const allListen = cUnits.flatMap(u => (u.listening||[]).map(l => ({...l, unit: u.unit})));
   const allRead = cUnits.flatMap(u => (u.reading||[]).map(r => ({...r, unit: u.unit})));
   const allVocab = cUnits.flatMap(u => (u.vocabulary||[]).map(v => ({...v, unit: u.unit})));
@@ -1575,23 +1605,14 @@ function buildCourseExamSets(courseId) {
   const numSets = Math.max(1, Math.min(2, allListen.length));
   const sets = [];
   for (let s = 0; s < numSets; s++) {
-    // Part 1: Listening (1 audio + questions)
+    // Part 1: Listening
     const lItem = allListen[s % allListen.length];
     const p1Qs = (lItem.questions || [{ question: lItem.question, options: lItem.options, answer: lItem.answer }]).map((q, qi) => ({
       id: `p1_${qi}`, question: q.question, options: q.options, answer: q.answer
     }));
 
-    // Part 2: Reading (2a comprehension + 2b cloze)
+    // Part 2: Reading (2a comprehension + 2b real cloze passage)
     const rItem = allRead[s % allRead.length];
-    const clozeWords = allVocab.slice(s * 3, s * 3 + 4).map(v => v.word);
-    const clozeText = cUnits.map(u => u.title).join(" & ") + " — " + (rItem ? rItem.passage.split(".").slice(0, 3).map((sent, i) => {
-      const target = clozeWords[i];
-      if (target && sent.toLowerCase().includes(target.toLowerCase())) {
-        return sent.replace(new RegExp(target, "i"), `(${i+1}) ____`);
-      }
-      return sent;
-    }).join(". ") : "");
-    // Real cloze passage (Đoạn văn đục lỗ thực sự)
     const clozeBankByCourse = {
       1: [
         {
@@ -1630,15 +1651,16 @@ function buildCourseExamSets(courseId) {
         }
       ]
     };
-    const clozePool = clozeBankByCourse[courseId] || clozeBankByCourse[1];
+    const extraCloze = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.clozePassages)) ? u.examExtras.clozePassages : []);
+    const clozePool = extraCloze.length ? extraCloze : (clozeBankByCourse[courseId] || clozeBankByCourse[1]);
     const clozeObj = clozePool[s % clozePool.length];
-    const clozeItems = clozeObj.answers.map((ans, idx) => ({
+    const clozeItems = (clozeObj.answers || []).map((ans, idx) => ({
       id: `p2b_${idx}`,
       clue: `Chỗ trống (${idx+1}):`,
       answer: ans
     }));
 
-    // Part 3: Grammar & Logic (grammar, odd_one_out, reorder, error_spot)
+    // Part 3: Grammar & Logic
     const p3Qs = allTests.filter(q => ["grammar","odd_one_out","reorder","error_spot"].includes(q.type));
     const p3Slice = (s === 0 ? p3Qs.slice(0, 6) : p3Qs.slice(Math.max(0, p3Qs.length - 6)));
 
@@ -1653,28 +1675,31 @@ function buildCourseExamSets(courseId) {
     // Part 5: Writing
     const wItem = allWriting[s % allWriting.length];
 
-    // Part 6: Speaking (situational choice from dialogues + key sentences)
+    // Part 6: Speaking (6a situational + 6b Mic)
+    const extraSpk = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.speakingPrompts)) ? u.examExtras.speakingPrompts.map(sp => ({ type: "dialogue", unit: u.unit, prompt: sp.situation, options: sp.options, answer: sp.answer })) : []);
     const p6Qs = allTests.filter(q => q.type === "dialogue");
-    const extraP6 = allKeys.slice(0, Math.max(0, 3 - p6Qs.length)).map((k, i) => ({
+    const extraP6 = allKeys.slice(0, Math.max(0, 3 - p6Qs.length)).map(k => ({
       type: "dialogue",
       unit: k.unit,
       prompt: `Chọn câu phản hồi/mẫu câu đúng chủ đề Unit ${k.unit}:`,
       options: [k.sentence, "I am fine, thank you.", "It's a blue pencil."],
       answer: k.sentence
     }));
+    const extraMic = cUnits.flatMap(u => (u.examExtras && Array.isArray(u.examExtras.micSentences)) ? u.examExtras.micSentences.map(sentence => ({ unit: u.unit, sentence })) : []);
+    const micSource = extraMic.length ? extraMic : allKeys;
 
     sets.push({
       title: `Đề ${s + 1} (${course.label})`,
       part1: { unit: lItem.unit, title: lItem.title, script: lItem.script, questions: p1Qs },
       part2: {
         comp: { unit: rItem.unit, title: rItem.title, passage: rItem.passage, questions: rItem.questions || [] },
-        cloze: { title: "Đọc đoạn văn và điền từ thích hợp vào chỗ trống", passage: clozeObj.text, wordBank: [...clozeObj.bank].sort(() => Math.random()-0.5), items: clozeItems }
+        cloze: { title: "Đọc đoạn văn và điền từ thích hợp vào chỗ trống", passage: clozeObj.text, wordBank: [...(clozeObj.bank || [])].sort(() => Math.random()-0.5), items: clozeItems }
       },
       part3: p3Slice,
       part4: p4Items,
       part5: wItem,
-      part6: [...p6Qs, ...extraP6].slice(0, 4),
-      part6Mic: allKeys.slice(s * 2, s * 2 + 2).map((k, idx) => ({ id: `p6mic_${idx}`, unit: k.unit, sentence: k.sentence }))
+      part6: [...extraSpk, ...p6Qs, ...extraP6].slice(0, 4),
+      part6Mic: micSource.slice(s * 2, s * 2 + 2).map((k, idx) => ({ id: `p6mic_${idx}`, unit: k.unit, sentence: k.sentence }))
     });
   }
   return sets;
@@ -1733,8 +1758,6 @@ function renderCourseExam() {
   ).join("");
 
   const body = document.getElementById("examBody");
-  if (examSubmitted && examPartIdx === 6) { return; }
-
   let html = "";
   if (examPartIdx === 0) {
     const tid = regTTS(set.part1.script);
@@ -1865,7 +1888,7 @@ function renderCourseExam() {
       <h3 class="font-black text-base text-slate-800">${escapeHtml(w.title)}</h3>
       <p class="text-xs font-semibold text-slate-600">${escapeHtml(w.prompt)}</p>
       <div class="flex flex-wrap gap-1.5">${(w.wordBank||[]).map(wb => `<button onclick="examAnswers['p5']=(examAnswers['p5']?examAnswers['p5']+' ':'')+this.dataset.w;renderCourseExam()" data-w="${escapeHtml(wb)}" class="px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200 text-xs font-bold">+ ${escapeHtml(wb)}</button>`).join("")}</div>
-      <textarea oninput="examAnswers['p5']=this.value" rows="5" class="w-full p-3 rounded-xl border border-slate-300 text-sm" placeholder="Viết 3-4 câu của bé ở đây...">${escapeHtml(examAnswers['p5']||'')}</textarea>
+      <textarea ${examSubmitted?'disabled':''} oninput="examAnswers['p5']=this.value" rows="5" class="w-full p-3 rounded-xl border border-slate-300 text-sm" placeholder="Viết 3-4 câu của bé ở đây...">${escapeHtml(examAnswers['p5']||'')}</textarea>
       <button onclick="speakText(examAnswers['p5']||'')" class="px-4 py-1.5 rounded-xl bg-sky-500 text-white text-xs font-extrabold">🔊 Nghe lại bài viết</button>
     </div>`;
   } else {
@@ -1898,7 +1921,7 @@ function renderCourseExam() {
             <span class="text-sm font-extrabold text-slate-800">Câu đọc ${mi+1} (Unit ${m.unit}): "${escapeHtml(m.sentence)}"</span>
             <div class="flex gap-1.5">
               <button onclick="playTTSById('${tid}')" class="px-3 py-1.5 rounded-xl bg-white border border-pink-200 text-xs font-bold">🔊 Nghe mẫu</button>
-              <button ${examSubmitted?'disabled':''} onclick="startExamMic('${m.id}', '${escapeHtml(m.sentence).replace(/'/g,"\'")}', this)" class="px-3 py-1.5 rounded-xl bg-rose-500 text-white text-xs font-extrabold">🎤 Ghi âm</button>
+              <button ${examSubmitted?'disabled':''} onclick="startExamMic('${m.id}', '${escapeHtml(m.sentence).replace(/'/g,"\\'")}', this)" class="px-3 py-1.5 rounded-xl bg-rose-500 text-white text-xs font-extrabold">🎤 Ghi âm</button>
             </div>
           </div>
           <div class="text-xs font-bold text-slate-600">${rec ? `Bé đọc: <b>${escapeHtml(rec.heard)}</b> — Điểm: <span class="${rec.score>=6?'text-emerald-600':'text-rose-600'} font-black">${rec.score}/10 (${rec.score>=6?'Đạt':'Cần luyện thêm'})</span>` : 'Chưa ghi âm.'}</div>
@@ -1926,7 +1949,6 @@ function submitCourseExam() {
   clearInterval(examTimer);
   const set = examSets[examSetIdx];
 
-  // Score each part
   const p1Ok = set.part1.questions.filter(q => examAnswers[q.id] === q.answer).length;
   const p2aOk = set.part2.comp.questions.filter((q, i) => examAnswers[`p2a_${i}`] === q.answer).length;
   const p2bOk = set.part2.cloze.items.filter(it => (examAnswers[it.id]||"").trim().toLowerCase() === it.answer.toLowerCase()).length;
@@ -1934,7 +1956,7 @@ function submitCourseExam() {
   const p3Ok = set.part3.filter((q, i) => examAnswers[`p3_${i}`] === q.answer).length;
   const p4Ok = set.part4.filter(it => (examAnswers[it.id]||"").trim().toLowerCase() === it.answer.toLowerCase()).length;
   const p5Words = ((examAnswers['p5']||"").trim().match(/\S+/g) || []).length;
-  const p5Ok = p5Words >= 3 ? 1 : 0; // Chỉ cần bé viết đúng yêu cầu là đạt
+  const p5Ok = p5Words >= 3 ? 1 : 0;
   const p6Ok = set.part6.filter((q, i) => examAnswers[`p6_${i}`] === q.answer).length;
 
   const totalOk = p1Ok + p2aOk + p2bOk + p3Ok + p4Ok + p5Ok + p6Ok;
